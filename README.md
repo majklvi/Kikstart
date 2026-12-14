@@ -1,16 +1,16 @@
 # Kikstart II · The Construction Set
 
-**[▶ Hrát přímo v prohlížeči](https://majklvi.github.io/Kikstart/)**
+**[▶ Play in your browser](https://majklvi.github.io/Kikstart/)** · [Čeština](README.cs.md)
 
-[Stáhnout pro hraní offline](https://github.com/majklvi/Kikstart/raw/refs/heads/gh-pages/index.html) · Stažený soubor `index.html` otevřete v prohlížeči.
+[Download for offline play](https://github.com/majklvi/Kikstart/raw/refs/heads/gh-pages/index.html) · Open the downloaded `index.html` in your browser.
 
-**[Rychlý start](docs/rychly-start.md)** · **[Herní strategie a přehled překážek](docs/strategie.md)**
+**[Quick start](docs/rychly-start.md)** · **[Riding techniques and obstacle guide](docs/strategie.md)**
 
-Motocyklové závody na 24 tratích A–X pro jednoho nebo dva hráče. Webová verze 20 nabízí přepínání mezi obrazem C64 a vektorovou grafikou. DOSová verze 21 se sestavuje pro 286/EGA i 386/VGA.
+Race against the computer or a friend on 24 motorcycle trials courses (A–X). The web edition (build 20) lets you switch between C64 and vector graphics during a race. The [DOS edition (build 21)](https://github.com/majklvi/Kikstart/releases/tag/dos-21) includes versions for 286/EGA and 386/VGA.
 
 ## Web
 
-Použijte Node.js 22 LTS s npm. Z kořene repozitáře spusťte
+Use Node.js 22 LTS with npm. From the repository root, run
 
 ```sh
 cd web
@@ -18,9 +18,9 @@ npm ci
 npm run build
 ```
 
-Otevřete `web/dist/Kikstart.html` přímo z disku. Enter otevře nabídku a další Enter spustí výchozí sérii A–E. [Ovládání, zvuk a editor](web/README.md).
+Open `web/dist/Kikstart.html` directly in your browser. Press Enter to open the menu, then Enter again to start the default A–E series. See [Controls, audio and the course editor](web/README.md) (in Czech).
 
-Při vývoji použijte `npm run dev`. Testy spouštějte ze složky web po sestavení.
+For development, run `npm run dev`. To test the build, run these commands from the `web` directory.
 
 ```sh
 npm test
@@ -30,7 +30,7 @@ npm run test:e2e
 
 ## DOS
 
-Nainstalujte Python 3.12 a NASM 2.16.03. Z kořene repozitáře spusťte v PowerShellu
+Install Python 3.12 and NASM 2.16.03. Open PowerShell in the repository root and run
 
 ```powershell
 python -m venv .venv
@@ -38,19 +38,19 @@ python -m venv .venv
 .venv\Scripts\python.exe dos/build.py
 ```
 
-Pokud NASM není v PATH, připojte k poslednímu příkazu `--nasm C:\cesta\nasm.exe`. Na Linuxu použijte `python3` a následně `.venv/bin/python`.
+If NASM is missing from your PATH, append `--nasm C:\path\to\nasm.exe` to the last command. On Linux, use `python3` to create the virtual environment and `.venv/bin/python` for the remaining commands.
 
-Rozbalte `dos/KIKDOS.ZIP` do jednoho adresáře na DOSovém počítači nebo v DOSBoxu. Ponechte oba programy a pět datových souborů pohromadě. Ve Windows s dosbox.exe v PATH lze rovnou použít uvedené spouštěče.
+Extract `dos/KIKDOS.ZIP` into a single directory on your DOS machine or in DOSBox. Keep both programs and all five data files together. On Windows, you can use the launchers below after building if `dosbox.exe` is on your PATH.
 
-| Program | Procesor a grafika | Volná konvenční paměť | Spouštěč |
+| Program | CPU and graphics | Free conventional memory | Launcher |
 | --- | --- | --- | --- |
 | KIK286.COM | 286+, EGA | 512 KiB | dos/play286.cmd |
 | KIKSTART.COM | 386+, VGA | 448 KiB | dos/play.cmd |
 
-Zvuk zvolte při startu. [Ovládání a nastavení Sound Blasteru](dos/README.TXT).
+Choose your sound device at startup. See [Controls and Sound Blaster setup](dos/README.TXT).
 
-## Zdrojová data
+## Source data
 
-Obě sestavení jsou nezávislá na původní disketě, PRG i úplném výpisu paměti. [Mapa dat](assets/sections.json) určuje, kam se při sestavení načtou jednotlivé bloky do prázdné paměti. Obsahují části původních rutin 6502 pro přípravu tratí a fyziku, grafiku a hudební tabulky. [Překladač pro DOS](dos/translate.py) převádí závodní logiku do assembleru x86. Na webu ji zpracovává [simulace](web/src/routines.ts).
+You can build both ports without the original disk image, PRG or full memory dump. The [memory map](assets/sections.json) specifies where each build loads data into an empty address space. These blocks contain parts of the original 6502 routines for course setup and physics, along with graphics and music tables. The [DOS translator](dos/translate.py) converts the racing logic to x86 assembly. The web edition runs it in a [TypeScript simulation](web/src/routines.ts).
 
-Složka art obsahuje výtvarné podklady obou portů. V analysis/vice jsou referenční průběhy závodů pro testy. WAV v assets/audio jsou zkrácené referenční nahrávky pro kontrolu zvuku. Původní hra a převzatá data náležejí jejich autorům a držitelům práv.
+The `art` directory contains artwork for both ports. Tests use reference race traces in `analysis/vice` and short WAV excerpts in `assets/audio` to check the simulation and sound. The original game and its assets belong to their respective creators and rights holders.

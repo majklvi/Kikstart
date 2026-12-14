@@ -1,90 +1,92 @@
-# Kikstart II · Jak projet trať bez pádu
+# Kikstart II · How to finish without crashing
 
-[Hrát v prohlížeči](https://majklvi.github.io/Kikstart/) · [Stáhnout verzi pro DOS](https://github.com/majklvi/Kikstart/releases/tag/dos-21)
+**English** · [Čeština](strategie.cs.md)
 
-**Před schodem zvedni přední kolo, před dírou skoč a před dřevem brzdi.** U pneumatik je to obráceně. Když na ně vjedeš moc pomalu, spadneš.
+[Play in your browser](https://majklvi.github.io/Kikstart/) · [Download the DOS edition](https://github.com/majklvi/Kikstart/releases/tag/dos-21)
 
-V sérii rozhoduje součet časů z pěti tratí. Jeden pád tě může stát víc než několik opatrných nájezdů. Nejdřív se nauč projet obtížné místo třikrát za sebou. Pak zkus brzdit o kousek později.
+**Lift the front wheel before a step, jump before a gap and brake before wood.** Keep your speed up on tyres. Go too slowly and you’ll crash.
 
-## Ovládání
+In a series, your times on all five courses add up. One crash can cost more time than several cautious approaches. Practise a tricky section until you can clear it three times in a row. Then try braking a little later.
 
-První hráč jede nahoře. Dole jede počítač nebo druhý hráč. Tabulka uvádí výchozí klávesy.
+## Controls
 
-| Akce | Hráč 1 na webu i v DOSu | Hráč 2 na webu | Hráč 2 v DOSu | Joystick |
+Player 1 rides on the top half of the screen. The computer or Player 2 rides below. These are the default controls.
+
+| Action | Player 1 on web and DOS | Player 2 on web | Player 2 in DOS | Joystick |
 |---|---|---|---|---|
-| Plyn | → | D | D | Doprava |
-| Brzda | ← | A | A | Doleva |
-| Zvednout přední kolo | ↑ | W | W | Nahoru |
-| Skok | Mezerník | S | F | První tlačítko |
+| Accelerate | → | D | D | Right |
+| Brake | ← | A | A | Left |
+| Lift the front wheel | ↑ | W | W | Up |
+| Jump | Space | S | F | Button 1 |
 
-- **Web** · Stiskni Enter a vyber **Single race** pro jednu trať nebo **Start series** pro sérii. V nabídce **Controls** můžeš změnit klávesy. Při jízdě přepíná V grafiku a F celou obrazovku.
-- **DOS** · Klávesou Tab přepni na samostatnou trať, šipkami ji vyber a potvrď Enterem. Klávesa 3 v nabídce otevře nastavení ovládání. Při závodě R opakuje jízdu.
-- **Obě verze** · P pozastaví jízdu, M přepne zvuk a Q během závodu přepne hudbu. V sérii můžeš pětkrát stisknout stejné písmeno A–X a trénovat jedinou trať.
-- **Původní C64** · Na klávesnici prvního hráče je plyn na 2, brzda na Ctrl, zdvih na 1 a skok na mezerníku.
+- **Web** · Press Enter, then choose **Single race** for one course or **Start series** for five. You can change the keys under **Controls**. During a race, V switches graphics modes and F toggles full screen.
+- **DOS** · Press Tab to switch to a single race, choose a course with the arrow keys and press Enter. Press 3 in the menu to change the controls. During a race, R restarts the run.
+- **Both editions** · P pauses or resumes the race, M toggles all sound and Q toggles the music during a race. To practise one course five times, press the same letter (A–X) five times when selecting a series.
+- **Original C64** · Player 1 uses 2 to accelerate, Ctrl to brake, 1 to lift the front wheel and Space to jump.
 
-## Tři techniky, které ušetří nejvíc času
+## Three ways to save time
 
-### 1. Na schody po zadním
+### 1. Ride up steps on the rear wheel
 
-Představ si, kam za okamžik narazí přední pneumatika. Pokud je před ní nízká svislá hrana a nahoře pokračuje cesta, drž plyn a stiskni **↑ ještě před hranou**. Kolo se zvedá postupně. Jakmile přejedeš hranu a zadní kolo tě vytáhne nahoru, šipku pusť.
+Watch where the front tyre is heading. If there’s a low vertical edge with a rideable surface on top, keep the throttle open and press **↑ before you reach the edge**. The front wheel takes time to rise. Release ↑ once the front wheel clears the edge and the rear wheel pushes the bike up.
 
-Na pravidelných stoupajících stupních můžeš držet **→ + ↑** přes několik hran. Na vrcholu zdvih uvolni. Na rovině se při dlouhém držení motorka převrátí dozadu, při zkoušce z vodorovné polohy přibližně za 1,5 sekundy. Na kládě a dřevěné bráně stačí k pádu už pokus o zdvih.
+On a steady climb, you can hold **→ + ↑** over several steps. Release ↑ at the top. On level ground, holding ↑ too long flips the bike backwards. In a test starting with the bike level, that took about 1.5 seconds. On logs and wooden gates, even trying to lift the wheel causes a crash.
 
-**Když přelétneš přes řídítka hned u první hrany**, začni zvedat dřív. **Když spadneš na záda až nahoře**, pouštěj ↑ dřív. U vysoké stěny zkus místo delšího zdvihu skok na horní plochu.
+**If you go over the handlebars at the first step**, start lifting earlier. **If you flip backwards at the top**, release ↑ sooner. For a high wall, try jumping onto the top.
 
-### 2. Před skokem si vyber místo dopadu
+### 2. Pick your landing spot before you jump
 
-Na nájezdu nejdřív najdi bezpečnou plochu za překážkou. Plyn ani brzda ti za letu běžně nepomohou. Rychlost uprav na zemi a **mezerník stiskni, dokud se motorka ještě opírá o povrch**. Ve velké rychlosti tě některé rampy vynesou samy.
+Look for a safe stretch of ground beyond the obstacle. The throttle and brake have little effect in mid-air. Set your speed on the ground and **press Space while the bike is still touching the surface**. At high speed, some ramps launch you automatically.
 
-Pro jeden skok mezerník krátce stiskni a pusť ještě ve vzduchu. Když ho držíš, motorka se po přistání může znovu odrazit. To se hodí u pravidelné řady děr. Před úsekem, kde musíš brzdit, by tě další skok připravil o potřebné místo.
+For a single jump, tap Space and release it before landing. Holding Space can make the bike jump again as soon as it lands. This works well over evenly spaced gaps. If you need to slow down after landing, that extra jump can use up your braking distance.
 
-### 3. Po zabrzdění pusť obě vodorovné šipky
+### 3. Release both arrow keys after braking
 
-Na běžné rovině si motorka drží rychlost i bez plynu. Když se blíží kláda, pusť →, stiskni ← a při rychlosti kolem **85–90** pusť i brzdu. Přes dřevo už jen jeď. Plyn přidej, až ho opustí i zadní kolo. Pouhé puštění plynu před překážkou tě nezpomalí.
+On level ground, the bike holds its speed when you release the throttle. As you approach a log, release →, press ← and let go of the brake at about **85–90**. Coast across the wood. Wait until the rear wheel clears the far end before accelerating. Releasing the throttle alone won’t slow you down.
 
-## Tahák k překážkám
+## Obstacle guide
 
-Čísla jsou hodnoty na rychloměru vektorového webu a DOSu. Hranice platí při jízdě po daném povrchu. I při správné rychlosti musíš zvládnout nájezd a vybrat bezpečný dopad.
+The numbers match the speedometer in the vector view on the web and in DOS. The limits apply while riding on each surface. Even at the right speed, you still need to clear the leading edge and land somewhere safe.
 
-| Překážka | Jak ji projet | Častá chyba |
+| Obstacle | How to clear it | Common mistake |
 |---|---|---|
-| Dřevěná brána a kláda | **Pod 96**, obě kola dole. Zpomal už před nájezdovou rampou. | Dopad přímo na dřevo, zdvih nebo přidání plynu před koncem. |
-| Tvárnice a hrboly | **Pod 160**. Zkus 145–150 a drž stejné tempo. | Plyn uprostřed delšího úseku. |
-| Cihlové zdi a cihlové rampy | **Pod 224**. Zkus 210. U ostré hrany navíc zvedni kolo nebo skoč. | Vjezd plnou rychlostí i na mírný cihlový svah. |
-| Pneumatiky | **Alespoň 128**. Přijeď raději se 140 nebo víc. | Brzdění jako před hrboly nebo příliš pomalý rozjezd po pádu. |
-| Voda a krátké příkopy | Přenes přes mezeru obě kola. U řady sleduj i plochu mezi dalšími dvěma dírami. | Samotný zdvih nechá zadní kolo spadnout do mezery. |
-| Bahno | Krátký úsek přeskoč, zvlášť když hned následuje rampa. V bahně zpomaluješ i s plynem. | Počítáš se stejnou rychlostí odrazu jako před bahnem. |
-| Hliněná a travnatá rampa, můstek | Na dlouhý skok se rozjeď. Pokud za hranou brzy následuje dřevo, zpomal už před odrazem. | Skok navíc tě může přenést přes bezpečnou rovinu. |
-| Schod, travnatá plošina a piknikový stůl | Nízkou hranu vyjeď po zadním. Na schod i desku stolu lze doskočit shora. | Přední kolo narazí do čela překážky. |
-| Sud a telefonní budka | Miř až za ně. Na jejich vršek nelze bezpečně dopadnout. | Zacházíš s nimi jako se stolem. |
-| Pružina | Nastav rychlost před kontaktem. Pružina tě vymrští sama. | Držení skoku odraz neutlumí. |
-| Oheň | Projeď v klidné fázi nebo přeskoč plamen dost vysoko. Při opakovaném zásahu změň už tempo příjezdu. | Nízký skok v okamžiku, kdy plamen vyšlehne. |
+| Wooden gates and logs | Stay **below 96** with both wheels down. Slow down before the approach ramp. | Landing on the wood, lifting the wheel or accelerating too soon. |
+| Breeze blocks and bumpy ground | Stay **below 160**. Aim for 145–150 and hold that speed. | Accelerating halfway across a long stretch. |
+| Brick walls and ramps | Stay **below 224**. Try 210. Lift the front wheel or jump at a sharp edge. | Taking even a gentle brick slope at full speed. |
+| Tyres | Keep your speed **at or above 128**. Aim for 140 or more. | Braking as you would for bumps or approaching too slowly after a crash. |
+| Water and short gaps | Get both wheels across. For consecutive gaps, look for a landing spot between them. | Lifting only the front wheel lets the rear wheel drop into the gap. |
+| Mud | Jump short patches, especially before a ramp. Mud slows you down even at full throttle. | Expecting to leave the mud at the same speed you entered it. |
+| Dirt ramps, grass ramps and ski jumps | Build up speed for a long jump. If wood follows the ramp, slow down before takeoff. | An extra jump can carry you past the safe landing area. |
+| Steps, grassy platforms and picnic tables | Lift the front wheel over low edges. You can land on a step or tabletop. | Hitting the vertical face with the front wheel. |
+| Barrels and telephone boxes | Aim beyond them. Their tops are unsafe to land on. | Trying to land on them as you would on a table. |
+| Springs | Set your speed before contact. The spring launches you automatically. | Holding the jump button won’t soften the bounce. |
+| Fire | Ride through when the flames die down or jump high enough to clear them. If you keep getting caught, change your approach speed. | Jumping too low as the flames flare up. |
 
-**Na sněhu začni brzdit zhruba dvakrát dřív.** Z maxima 250 pod 96 se na běžném povrchu dostaneš asi za 0,46 s, na sněhu za 1,04 s. Také rozjezd trvá přibližně dvakrát déle. V noci platí stejné brzdění jako ve dne.
+**Allow about twice as much time to brake on snow.** Slowing from the maximum of 250 to below 96 takes about 0.46 seconds on normal ground and 1.04 seconds on snow. Accelerating also takes about twice as long on snow. Braking at night works the same as in daylight.
 
-## Trať A · NICE N EASY krok za krokem
+## Course A · NICE N EASY walkthrough
 
-Tento průjezd jsem ověřil v simulaci webové verze pro horního jezdce. Výsledný čas byl **27,82 s bez pádu**. Časy odečítej od rozběhnutí stopek po startovním signálu. Pokud se tvá rychlost liší, řiď se polohou motorky. Za první brzdou už se časy mohou výrazně rozcházet.
+This run took **27.82 seconds without a crash** in the web simulation with Player 1. Follow the race clock, which starts after the starting signal. If your speed differs, use the landmarks. Even a small change in braking can put you well ahead of or behind the times below.
 
-| Čas na stopkách | Co vidíš | Co udělat |
+| Race clock (s) | What to look for | What to do |
 |---|---|---|
-| 0,00 | Rozjezd a první vysoká rampa | Drž → už při odpočtu. Na rychlosti 250 přeskočíš první vodu bez mezerníku. |
-| 3,76 | Po dopadu zbývá kus roviny před zelenými stupni | K plynu přidej ↑. Drž ji přes celé stoupání. Čekat až k první hraně je pozdě. |
-| 7,06 | Nejvyšší zelený stupeň a začátek můstku | Pusť ↑, drž →. Můstek tě přenese přes vodu a ohně. |
-| 9,86 | Rovina po přistání, vpředu cihlový nájezd na kládu | Pusť → a brzdi asi půl sekundy. V této jízdě jsem brzdu pustil v 10,34 s a rychlost se ustálila na 82. |
-| 10,34–19,26 | Cihlový nájezd, kláda a tři dřevěné brány za sebou | Nech všechny jízdní klávesy uvolněné. Počkej, až motorka sjede z poslední brány a přistane na rovině. |
-| 19,26 | Rovina a bahno | Znovu drž →. Za bahnem máš ještě dost místa na rozjezd. |
-| 22,06 | Horní část další hliněné rampy před vodou | Při plném plynu krátce ťukni do mezerníku. Tady se odraz navíc hodí, aby ses dostal na protější svah. |
-| 24,86 | Blíží se první ze čtyř krátkých děr | Drž → a mezerník. Při 250 vycházejí opakované skoky mezi díry. Po překonání poslední mezerník pusť a dojeď do cíle. |
+| 0.00 | Start and first high ramp | Hold → during the countdown. At 250, you’ll clear the first stretch of water without pressing Space. |
+| 3.76 | Flat ground after landing, with green steps ahead | Keep holding → and press ↑. Hold both keys all the way up. Waiting until the first edge is too late. |
+| 7.06 | Highest green step and the start of the ski jump | Release ↑ and hold →. The jump carries you over the water and flames. |
+| 9.86 | Flat ground after landing, with a brick ramp leading to a log | Release → and brake for about half a second. In the test run, releasing the brake at 10.34 seconds let the speed settle at 82. |
+| 10.34–19.26 | Brick ramp, log and three wooden gates in a row | Release all riding controls. Wait until the bike clears the last gate and lands on the flat. |
+| 19.26 | Flat ground and mud | Hold → again. There’s enough room to get back up to speed after the mud. |
+| 22.06 | Near the top of the next dirt ramp before the water | Tap Space at full throttle. The extra lift helps you reach the opposite slope. |
+| 24.86 | First of four short gaps ahead | Hold → and Space. At 250, the bike lands between gaps and jumps again. Release Space after clearing the last gap and ride to the finish. |
 
-Pokud na konci padáš do druhé nebo třetí díry, zkus zachovat plnou rychlost a posunout **první odraz**. Při této jízdě fungovalo začít držet skok přibližně mezi 24,74 a 25,06 s. Při pomalejším příjezdu se rozestupy skoků zkrátí.
+If you keep falling into the second or third gap, maintain full speed and adjust the timing of the **first jump**. In the test run, pressing and holding Space between 24.74 and 25.06 seconds worked. At lower speeds, each jump covers less ground.
 
-## Jak trénovat další tratě
+## Where to practise next
 
-- **B · QUICK N SLOW** učí brzdit už před rampou vedoucí na dřevo. Při dalším pokusu měň jen místo, kde začneš brzdit.
-- **E · GET MOVING** kombinuje pomalé brány a rychlé pneumatiky. Po dřevě hned přidej a před pneumatikami zkontroluj rychloměr.
-- **F · SNOW JOKE** využij k nácviku delšího rozjezdu na sněhu. **H · THE FIRE AT NIGHT** k načasování průjezdu ohněm.
+- **B · QUICK N SLOW** teaches you to brake before a ramp that leads onto wood. Change only your braking point on each attempt.
+- **E · GET MOVING** combines slow wooden gates with fast tyre sections. Accelerate as soon as you clear the wood and check your speed before the tyres.
+- **F · SNOW JOKE** gives you practice with longer run-ups on snow. Try **H · THE FIRE AT NIGHT** to work on timing your approach to flames.
 
-V DOSu stiskni v nabídce **Y**. Pomocí **PgUp/PgDn** vyber překážku, šipkami nahoru a dolů nastav počáteční rychlost a Enterem vyjeď. **R** opakuje pokus, **T** tě vrátí k výběru. Na webu můžeš v editoru postavit krátký úsek s jedním problematickým místem a použít **Test ride**.
+In DOS, press **Y** in the menu. Use **PgUp/PgDn** to select an obstacle, set your starting speed with ↑ or ↓ and press Enter to ride. **R** retries the section and **T** returns to the selector. On the web, build a short section around one tricky obstacle in the editor and select **Test ride**.
 
-Po pádu se čas počítá dvojnásobně jen během hledání bezpečné roviny pro návrat. Před dlouhou sérií překážek se proto obzvlášť vyplatí obětovat pár desetin na jistý nájezd.
+After a crash, the clock runs at double speed only while the game searches for a safe, level place to put you back on the course. Before a long series of obstacles, spending a few tenths of a second on a safer approach can save you a lot of time.

@@ -1,28 +1,30 @@
-# Kikstart II · Rychlý start
+# Kikstart II · Quick start
 
-**Jedeš nahoře.** Dole závodí počítač nebo druhý hráč. Vyhrává kratší čas.
+**English** · [Čeština](rychly-start.cs.md)
 
-- **Web** · [Otevři hru](https://majklvi.github.io/Kikstart/) a dvakrát stiskni **Enter**. Spustíš sérii pěti tratí.
-- **DOS** · Vyber zvuk, na titulní obrazovce stiskni libovolnou klávesu a v nabídce potvrď **Start** klávesou **Enter**.
+**You ride on the top half of the screen.** The computer or a second player rides below. The fastest time wins.
 
-## Čtyři klávesy pro jízdu
+- **Web** · [Open the game](https://majklvi.github.io/Kikstart/) and press **Enter** twice to start a five-course series.
+- **DOS** · Choose a sound device, press any key on the title screen, then press **Enter** on **Start**.
 
-| Akce | Hráč 1 | Hráč 2 |
+## Four keys to ride
+
+| Action | Player 1 | Player 2 |
 |---|---|---|
-| Přidat plyn | **→** | D |
-| Brzdit | **←** | A |
-| Zvednout přední kolo | **↑** | W |
-| Skočit | **Mezerník** | S na webu, F v DOSu |
+| Accelerate | **→** | D |
+| Brake | **←** | A |
+| Lift the front wheel | **↑** | W |
+| Jump | **Space** | S on the web, F in DOS |
 
-**P** pozastaví hru. Dalším stisknutím pokračuješ.
+Press **P** to pause and **P** again to resume.
 
-## První trať A
+## Your first run on course A
 
-1. **Drž → už při odpočtu.** První vodu při plné rychlosti přeskočíš bez mezerníku.
-2. **Po dopadu drž → + ↑.** Vyjedeš po zadním kole nahoru po stupních. Na vrcholu pusť ↑, ať se nepřevrátíš.
-3. **Před kládou pusť → a brzdi ←.** Zpomal přibližně na 85, pusť brzdu a přes dřevo jeď po obou kolech.
-4. **Před dírou stiskni mezerník.** Odraz se ještě na zemi.
+1. **Hold → during the countdown.** At full speed, the ramp carries you over the first stretch of water without pressing Space.
+2. **Hold → + ↑ after landing.** Ride up the steps on your rear wheel. Release ↑ at the top to avoid flipping backwards.
+3. **Before the log, release → and brake with ←.** Slow to about 85, release the brake and coast across the wood with both wheels down.
+4. **Press Space just before a gap.** Jump while the bike is still on the ground.
 
-Po pádu tě hra sama vrátí na trať. Znovu přidej plyn.
+After a crash, the game puts you back on the course. Press → to accelerate again.
 
-[Podrobná strategie a návod k překážkám](strategie.md)
+[Read the full riding and obstacle guide](strategie.md)
