@@ -2,7 +2,9 @@
 
 [Sestavení a kontrola](../README.md)
 
-## Hratelná sestava 19 · Animovaná titulní obrazovka
+## Hratelná sestava 20 · Doznění hudby v cíli
+
+Na výsledkové obrazovce i mezi tratěmi série dozní poslední tóny SID nebo metalové úpravy včetně ozvěny. Po přehrání posledního kroku už nepřibývají nové noty. AudioWorklet nechá obálky přirozeně klesnout a po pěti sekundách přestane počítat zvuk. Další závod i nabídku lze spustit hned. Ruční pauza zvuk nadále zastaví okamžitě.
 
 Po sestavení otevřete přímo z disku **`web/dist/Kikstart.html`**. Stiskněte Enter nebo klikněte na titulní obrázek. Výchozí volbou je série A–E pro jednoho hráče proti počítači.
 
@@ -34,7 +36,7 @@ Na titulní obrazovce a v hlavní nabídce má vektorové logo podobu **kikstart
 
 Na vektorové titulní obrazovce jezdec třikrát za 17 sekund mrkne v nestejných rozestupech. Při nádechu se mu zvolna zvedá hrudník a hlava. Větve se kývají kolem kmene a mraky se pomalu posouvají. Při omezení pohybu se cyklus dýchání prodlouží ze 4,6 na 6 sekund a zpomalí i vítr. Titulní obrazovka C64 zůstává statická.
 
-V sestavě 19 prošlo 83 jednotkových testů a 44 scénářů v Chromiu. Testy animace jezdce, pozadí a třpytu loga prošly také ve Firefoxu a WebKitu. V Edge ve Windows se zapnutým omezením pohybu jsme bez emulace systémové předvolby ověřili mrkání, dýchání i pohyb větví a mraků v reálném čase.
+V sestavě 20 prošlo 83 jednotkových testů a 46 scénářů v Chromiu včetně měření dozvuku obou hudebních režimů. Testy animace jezdce, pozadí a třpytu loga prošly také ve Firefoxu a WebKitu. V Edge ve Windows se zapnutým omezením pohybu jsme bez emulace systémové předvolby ověřili mrkání, dýchání i pohyb větví a mraků v reálném čase.
 
 ### Obraz a přístupnost
 

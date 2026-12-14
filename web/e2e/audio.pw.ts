@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test'
 import { controlTime } from './time'
 import type { Message } from '../src/processor'
+import { readFileSync } from 'node:fs'
 
 declare global {
   interface Window { levels:()=>number[], events:Message[] }
@@ -107,6 +108,31 @@ test('mode changes preserve signal and fall, Q and independent mix',async({page}
   await page.reload()
   expect(await page.locator('#pauseMusic').isChecked()).toBe(true)
   expect(await page.locator('#audioStyle').inputValue()).toBe('enhanced')
+})
+
+for(const style of ['classic','enhanced']) test('last notes ring out on results: '+style,async({page})=>{
+  await observe(page)
+  await controlTime(page)
+  await page.addInitScript(style=>localStorage.setItem('kikstart:audio:1',JSON.stringify({style,fx:0})),style)
+  await page.goto('/')
+  await page.keyboard.press('Enter')
+  await page.locator('#single').evaluate(el=>(el as HTMLButtonElement).click())
+  await page.keyboard.press('Enter')
+  await page.keyboard.down('ArrowRight')
+  const tour=JSON.parse(readFileSync(new URL('../test/tour.json',import.meta.url),'utf8'))
+  await page.evaluate(end=>{
+    window.paintAt(0)
+    window.paintAt(end+.1)
+  },97+tour.A.steps+64)
+  await expect(page.locator('#status')).toHaveText('Results')
+  const peak=()=>page.evaluate(()=>Math.max(0,...window.levels()))
+  await expect.poll(peak,{intervals:[25]}).toBeGreaterThan(.01)
+  await page.waitForTimeout(300)
+  expect(await peak()).toBeGreaterThan(.001)
+  await expect.poll(peak,{timeout:6000}).toBeLessThan(.0001)
+  await page.keyboard.press('Enter')
+  await expect(page.locator('#play')).toHaveText('Pause')
+  expect(await page.evaluate(()=>window.events.filter(e=>e.type==='finish').length)).toBe(1)
 })
 
 test('without Web Audio the game explains silence and still runs',async({page})=>{

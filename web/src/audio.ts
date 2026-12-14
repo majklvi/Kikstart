@@ -110,6 +110,9 @@ export class AudioMix {
     } catch {this.error()}
   }
   stop() {this.active=false;void this.ctx?.suspend()}
+  finish() {
+    if(!this.failed) this.send({type:'finish'})
+  }
   menu() {
     if(!this.active) this.resume()
     if(!this.inMenu && !this.failed) this.send({type:'menu'})

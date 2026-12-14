@@ -74,7 +74,8 @@ function halt(done=false) {
   picker.disabled=mode!=='done'
   get('#home').hidden=false
   cancelAnimationFrame(animation)
-  mix.stop()
+  if(done) mix.finish()
+  else mix.stop()
   controls.clear()
   clock.suspend()
   panel.classList.toggle('results',done)

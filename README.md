@@ -4,7 +4,7 @@
 
 [Stáhnout pro hraní offline](https://github.com/majklvi/Kikstart/raw/refs/heads/gh-pages/index.html) · Stažený soubor `index.html` otevřete v prohlížeči.
 
-Motocyklové závody na 24 tratích A–X pro jednoho nebo dva hráče. Webová verze 19 nabízí přepínání mezi obrazem C64 a vektorovou grafikou. DOSová verze 21 se sestavuje pro 286/EGA i 386/VGA.
+Motocyklové závody na 24 tratích A–X pro jednoho nebo dva hráče. Webová verze 20 nabízí přepínání mezi obrazem C64 a vektorovou grafikou. DOSová verze 21 se sestavuje pro 286/EGA i 386/VGA.
 
 ## Web
 
