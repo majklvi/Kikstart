@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kikstart II</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>kikstart <i>II</i></h1>
+    <button id="home">Menu</button>
+    <button id="source" hidden>Custom set · Use original</button>
+    <select class="course" aria-label="Course"></select>
+    <div class="switch" aria-label="Graphics" role="group">
+      <button id="vector" aria-pressed="true" title="Vector graphics (V)">Vector</button>
+      <button id="retro" aria-pressed="false" title="Original graphics (V)">C64</button>
+    </div>
+    <button id="sound" aria-label="Sound" title="Sound (M)" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="M16 9l6 6m-6 0 6-6"/></svg>
+    </button>
+    <button id="levels" aria-label="Audio settings" title="Music and effects">
+      <svg viewBox="0 0 24 24"><path d="M5 3v10m0 4v4M12 3v4m0 4v10M19 3v9m0 4v5"/><circle cx="5" cy="15" r="2"/><circle cx="12" cy="9" r="2"/><circle cx="19" cy="14" r="2"/></svg>
+    </button>
+    <button id="detail" aria-label="Simple background" aria-pressed="false" title="Simple background (B during a race)">
+      <svg viewBox="0 0 24 24"><circle cx="17" cy="6" r="3"/><path d="M2 19 9 6l8 13ZM14 13l3-3 5 9h-5"/></svg>
+    </button>
+    <button id="full" aria-label="Full screen" title="Full screen (F)">
+      <svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+    </button>
+    <button id="play">Start</button>
+  </header>
+  <section id="screen" aria-label="Course A">
+    <button id="title" aria-label="Open main menu"><img alt="Kikstart II · The Construction Set"><span>Web remake</span></button>
+    <div id="menu" hidden>
+      <img id="credits" alt="Kikstart II">
+      <div id="retroCredits" hidden><div></div></div>
+      <div id="ticker">
+        <span>Welcome to Kikstart II</span>
+        <span>A browser remake of the 1987 Commodore 64 game</span>
+        <span>The web remake is written in TypeScript</span>
+        <span>Original 6502 code still controls the bikes</span>
+        <span>Web Audio recreates the SID soundtrack</span>
+        <span>Press V during a race for C64 or SVG graphics</span>
+      </div>
+      <div id="history">
+        <section>
+          <h2>Commodore 64 <small>Original</small></h2>
+          <dl>
+            <dt>Copyright</dt><dd>1987 Mr Chip Software</dd>
+            <dt>Programming</dt><dd>Shaun Southern</dd>
+            <dt>Graphics</dt><dd>Andrew Morris</dd>
+            <dt>Testing</dt><dd>Peter Liggett</dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Web remake <small>Browser</small></h2>
+          <dl>
+            <dt>Game code</dt><dd>TypeScript</dd>
+            <dt>Graphics</dt><dd>SVG &amp; Canvas</dd>
+            <dt>Sound</dt><dd>Web Audio API</dd>
+            <dt>Courses</dt><dd>24 originals + editor</dd>
+          </dl>
+        </section>
+      </div>
+      <div id="dashboard">
+        <nav aria-label="Main menu">
+          <button id="go">Start</button>
+          <button id="records">Records</button>
+          <button id="editor">Editor</button>
+          <button id="players">Players</button>
+          <button id="names">Names</button>
+        </nav>
+        <div id="lineup"><button id="settings">Controls</button>
+          <div><b>1</b><span id="one"></span></div>
+          <div><b>2</b><span id="two"></span></div>
+        </div>
+        <div id="selection">
+          <button id="single">Single race</button><button id="random">Z · Random</button>
+          <div id="legs"></div>
+        </div>
+      </div>
+    </div>
+    <div id="workshop" hidden>
+      <div>
+        <strong>EDITOR</strong>
+        <select id="track" aria-label="Edit course"></select>
+        <input id="name" maxlength="18" aria-label="Course name" placeholder="Course name">
+        <select id="weather" aria-label="Scenery">
+          <option value="DAY">Day</option><option value="SNOW">Snow</option><option value="NIGHT">Night</option>
+        </select>
+        <button id="blank">New course</button>
+        <button id="useSet">Play set</button>
+      </div>
+      <div id="preview"><span id="stampArea"></span><span id="cursor"></span></div>
+      <svg id="map" viewBox="0 0 2048 80" aria-label="Course profile">
+        <path fill="#318891" stroke="#62f3dc" stroke-width="4"/>
+        <rect width="304" height="80" fill="#ffffff1c" stroke="white" stroke-width="3"/>
+        <rect id="pin" width="8" height="80" fill="#ffdc67"/>
+      </svg>
+      <div>
+        <button id="prev" aria-label="One column left">◀</button>
+        <b id="position"></b>
+        <button id="next" aria-label="One column right">▶</button>
+        <select id="tool" aria-label="Obstacle"></select>
+        <button id="stamp">Stamp</button>
+        <button id="insert">+ Column</button>
+        <button id="delete">− Column</button>
+        <button id="undo">Undo</button>
+      </div>
+      <div>
+        <select id="slot" aria-label="Local save slot">
+          <option>Slot 1</option><option>Slot 2</option><option>Slot 3</option>
+        </select>
+        <button id="save">Save</button><button id="load">Load</button>
+        <input type="file" id="file" accept=".json,.bin" hidden>
+        <button id="import">Import</button>
+        <button id="json">Export JSON</button>
+        <button id="bin">Export C64</button>
+      </div>
+      <div role="status"><span id="note"></span><span id="error"></span></div>
+    </div>
+    <div id="drawing"></div>
+    <canvas hidden aria-label="C64 display"></canvas>
+    <dialog aria-labelledby="heading">
+      <form method="dialog">
+        <h2 id="heading"></h2>
+        <div id="details"></div>
+        <button id="close" value="ok">Done</button>
+      </form>
+    </dialog>
+    <dialog id="mixer" aria-labelledby="mixTitle">
+      <form method="dialog">
+        <h2 id="mixTitle">Music and effects</h2>
+        <label>Sound
+          <select id="audioStyle">
+            <option value="auto">Match graphics</option>
+            <option value="classic">C64 · SID</option>
+            <option value="enhanced">Enhanced · Metal</option>
+          </select>
+        </label>
+        <label>Music <input id="musicLevel" type="range" min="0" max="100"><span id="musicValue"></span></label>
+        <label>Effects <input id="effectLevel" type="range" min="0" max="100"><span id="fxValue"></span></label>
+        <label><input id="pauseMusic" type="checkbox">Pause music (Q during a race)</label>
+        <button>Done</button>
+      </form>
+    </dialog>
+    <div id="panel" hidden>
+      <h2 id="status"></h2><p></p><div id="splits"></div><button id="again"></button><button id="reassign">Controls</button><button id="leave">Quit race</button>
+    </div>
+    <output aria-live="polite"></output>
+  </section>
+  <aside id="hint"></aside>
+  <footer>
+    <span><kbd>→</kbd> Throttle</span><span><kbd>←</kbd> Brake</span>
+    <span><kbd>↑</kbd> Wheelie</span><span><kbd>Space</kbd> Jump</span>
+    <span><kbd>V</kbd> Graphics</span><span><kbd>P</kbd> Pause</span>
+  </footer>
+  <small id="warning" role="status"></small>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

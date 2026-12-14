@@ -1,0 +1,526 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="name description" viewBox="0 0 1520 855" preserveAspectRatio="xMidYMid meet">
+<title id="name">Kikstart II · F · Snow Joke · Vektorová studie</title>
+<desc id="description">Dva jezdci na zasněžených rampách. Horní jezdec stoupá po sněhu, dolní je ve vzduchu a zasahuje do přístrojů.</desc>
+<defs>
+ <clipPath id="window"><rect width="1520" height="340"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#5086df"/><stop offset=".37" stop-color="#92b9f4"/><stop offset=".65" stop-color="#ffcebd"/><stop offset="1" stop-color="#f8ddd8"/>
+ </linearGradient>
+ <radialGradient id="daylight">
+   <stop stop-color="#ffebae"/><stop offset="1" stop-color="#ffd79c" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="peaks" x2="0" y2="1"><stop stop-color="#5690da"/><stop offset="1" stop-color="#acc8f5"/></linearGradient>
+ <linearGradient id="drift" x2="0" y2="1"><stop stop-color="#f8e6e3"/><stop offset="1" stop-color="#cad8ff"/></linearGradient>
+ <g id="cirrus">
+  <path d="M0 39 38 31 71 32 91 19 109 18 123 9 154 1 173 4 193 21 205 18 241 20 270 35 329 43 252 47 211 44 156 49 59 42Z" fill="#ffdecb"/>
+  <path d="m43 37 37 1 43-20 25-2 26 9 19 4 40-3 32 13-44-3-22 8H83Z" fill="#dbcae3"/>
+  <path d="m38 42 79-2 43-7 31 7 70 4-33 4-106 1Zm161 15 67-5 72 3-14 3Z" fill="#abbaf1"/>
+ </g>
+ <g id="glacierSky">
+  <rect width="1520" height="340" fill="url(#sky)"/>
+  <circle cx="1038" cy="100" r="155" fill="url(#daylight)" opacity=".8"/>
+  <circle cx="1038" cy="100" r="42" fill="#fff1bc"/>
+  <path fill="#ffedcf" d="m932 113 80-5 106 6-86 4Zm55 22 106-8 39 4-103 6Z"/>
+  <use xlink:href="#cirrus" transform="translate(-18 24) scale(.74)"/>
+  <use xlink:href="#cirrus" transform="translate(602 53) scale(.83)"/>
+  <use xlink:href="#cirrus" transform="translate(1261 19) scale(.97)"/>
+  <path fill="#ffcdbf" d="m54 86 137-3 51 3-127 5ZM494 58l82-2 29 3-36 3Zm659 31 36-4 90 2-61 5Z"/>
+ </g>
+ <g id="alps">
+  <path fill="#b9bbeb" d="M-25 210 71 157 93 161 143 136 211 180 260 168 292 175 352 132 446 201 607 123 694 168 786 149 931 171 1010 154 1090 178 1136 144 1161 139 1239 91 1345 163 1459 98 1550 166 1660 156V355H-25Z"/>
+  <path fill="#f3dfe9" d="m105 155 38-19 53 35-42-13-6-8-23 13 3-8Zm449-6 53-26 60 31-37-4-17-12-18 6 8-11-25 16Zm599-5 86-53 93 63-57-19-34-29-19 25-3-11-35 22Zm244-10 62-36 55 42-49-25-10 11-2-8Z"/>
+  <path fill="url(#peaks)" d="M-30 170 20 126 36 133 68 108 105 145 121 150 178 200 209 193 254 204 358 187 429 198 477 166 508 160 559 106 596 143 608 142 695 211 727 206 753 222 824 175 850 180 902 154 952 205 1000 216 1102 187 1150 194 1226 159 1244 164 1299 128 1348 166 1392 154 1429 171 1487 117 1503 120 1528 97 1640 182V360H-30Z"/>
+  <path fill="url(#drift)" d="M-30 170 20 126 36 133 68 108 105 145 121 150 164 189 105 162 102 151 74 139 69 122 42 158 40 145 8 159 16 142ZM411 207 477 166 508 160 559 106 596 143 608 142 665 187 609 161 597 163 569 136 561 133 557 152 539 171 543 150 510 183 507 168 487 181 493 172ZM782 203 824 175 850 180 902 154 939 192 901 168 895 180 889 174 868 197 842 191 831 197 830 183ZM1208 170 1226 159 1244 164 1299 128 1348 166 1304 147 1302 155 1287 147 1258 174 1241 169ZM1434 166 1487 117 1503 120 1528 97 1599 152 1545 130 1530 110 1514 137 1496 130 1474 154 1478 140Z"/>
+  <path fill="#477cc4" d="m80 149 31 27 43 25-23-6Zm470 31 16-33 27 32-19-5-11 6-8 16-29 16Zm59-10 64 36-36-8Zm268 47 30-38 26 35-32-13Zm401-34 25-19 12 23-19-9-45 37Zm224-18 26-35 26 42-20-10-14 13Z"/>
+  <path fill="#90aee1" d="M-45 235 58 196 173 219 236 218 344 253 511 228 595 209 669 238 766 234 919 216 1024 244 1129 232 1207 188 1301 217 1420 205 1642 243V359H-45Z"/>
+  <path fill="#bfcef2" d="m-20 200 110-4 137 10-162 1Zm439 17 127-4 84 9-90-1Zm216 15 172-10 46 7-125 2Zm505-20 74-8 153 7-66 3Z"/>
+ </g>
+ <path id="silhouette" d="M-15 0-8-10-12-9-5-21-9-19-3-31-5-29 0-45 5-29 3-31 9-18 6-20 13-9 9-11 16 0Z"/>
+ <g id="icedPine">
+   <use xlink:href="#silhouette"/>
+   <path fill="#90bcec" d="M0-45-5-29-1-32 0-28 3-29ZM-3-30-9-19-3-22-1-19 3-23 8-19 2-29 0-25ZM-5-20-12-9-4-12-1-10 3-14 11-10 6-20 6-15-1-14Z"/>
+ </g>
+<g id="woodland">
+  <g fill="#688ecc">
+    <polygon points="-50,361 -40,254 -17,259 4,264 21,268 43,272 64,276 80,279 99,282 110,283 123,284 135,285 153,286 171,286 185,286 206,285 228,283 248,281 259,280 281,277 292,275 303,274 319,272 333,270 353,267 371,265 393,263 411,262 425,261 434,261 446,261 465,261 474,261 494,261 511,262 522,263 538,263 561,265 581,266 597,266 607,266 622,267 634,267 655,266 669,266 685,265 705,263 722,262 741,259 757,257 770,255 781,254 790,253 803,251 820,248 841,245 852,244 873,241 882,241 899,240 915,239 935,239 948,239 963,240 976,241 999,243 1019,246 1042,251 1058,254 1075,257 1094,262 1106,264 1129,269 1146,273 1161,276 1170,277 1193,281 1204,282 1219,283 1230,284 1239,285 1262,285 1278,285 1293,285 1310,284 1328,282 1341,281 1360,279 1370,277 1384,276 1395,274 1409,272 1431,270 1452,267 1473,265 1483,264 1492,264 1514,263 1533,262 1544,262 1567,262 1588,263 1601,263 1615,264 1624,265 1644,266 1663,267 1690,361"/>
+    <use xlink:href="#silhouette" transform="translate(-40 256) scale(0.32)"/>
+    <use xlink:href="#silhouette" transform="translate(-17 261) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(4 266) scale(0.74)"/>
+    <use xlink:href="#silhouette" transform="translate(21 270) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(43 274) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(64 278) scale(0.52)"/>
+    <use xlink:href="#silhouette" transform="translate(80 281) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(99 284) scale(0.75)"/>
+    <use xlink:href="#silhouette" transform="translate(110 285) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(123 286) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(135 287) scale(1.05)"/>
+    <use xlink:href="#silhouette" transform="translate(153 288) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(171 288) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(185 288) scale(1.02)"/>
+    <use xlink:href="#silhouette" transform="translate(206 287) scale(0.58)"/>
+    <use xlink:href="#silhouette" transform="translate(228 285) scale(0.57)"/>
+    <use xlink:href="#silhouette" transform="translate(248 283) scale(0.88)"/>
+    <use xlink:href="#silhouette" transform="translate(259 282) scale(0.70)"/>
+    <use xlink:href="#silhouette" transform="translate(281 279) scale(0.36)"/>
+    <use xlink:href="#silhouette" transform="translate(292 277) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(303 276) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(319 274) scale(0.99)"/>
+    <use xlink:href="#silhouette" transform="translate(333 272) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(353 269) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(371 267) scale(1.08)"/>
+    <use xlink:href="#silhouette" transform="translate(393 265) scale(1.13)"/>
+    <use xlink:href="#silhouette" transform="translate(411 264) scale(0.39)"/>
+    <use xlink:href="#silhouette" transform="translate(425 263) scale(1.03)"/>
+    <use xlink:href="#silhouette" transform="translate(434 263) scale(0.99)"/>
+    <use xlink:href="#silhouette" transform="translate(446 263) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(465 263) scale(0.62)"/>
+    <use xlink:href="#silhouette" transform="translate(474 263) scale(1.18)"/>
+    <use xlink:href="#silhouette" transform="translate(494 263) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(511 264) scale(0.85)"/>
+    <use xlink:href="#silhouette" transform="translate(522 265) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(538 265) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(561 267) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(581 268) scale(1.13)"/>
+    <use xlink:href="#silhouette" transform="translate(597 268) scale(0.95)"/>
+    <use xlink:href="#silhouette" transform="translate(607 268) scale(0.92)"/>
+    <use xlink:href="#silhouette" transform="translate(622 269) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(634 269) scale(0.40)"/>
+    <use xlink:href="#silhouette" transform="translate(655 268) scale(0.64)"/>
+    <use xlink:href="#silhouette" transform="translate(669 268) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(685 267) scale(0.89)"/>
+    <use xlink:href="#silhouette" transform="translate(705 265) scale(0.83)"/>
+    <use xlink:href="#silhouette" transform="translate(722 264) scale(0.85)"/>
+    <use xlink:href="#silhouette" transform="translate(741 261) scale(0.70)"/>
+    <use xlink:href="#silhouette" transform="translate(757 259) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(770 257) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(781 256) scale(0.38)"/>
+    <use xlink:href="#silhouette" transform="translate(790 255) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(803 253) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(820 250) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(841 247) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(852 246) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(873 243) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(882 243) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(899 242) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(915 241) scale(0.58)"/>
+    <use xlink:href="#silhouette" transform="translate(935 241) scale(0.63)"/>
+    <use xlink:href="#silhouette" transform="translate(948 241) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(963 242) scale(0.74)"/>
+    <use xlink:href="#silhouette" transform="translate(976 243) scale(0.69)"/>
+    <use xlink:href="#silhouette" transform="translate(999 245) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1019 248) scale(0.90)"/>
+    <use xlink:href="#silhouette" transform="translate(1042 253) scale(1.15)"/>
+    <use xlink:href="#silhouette" transform="translate(1058 256) scale(0.51)"/>
+    <use xlink:href="#silhouette" transform="translate(1075 259) scale(0.94)"/>
+    <use xlink:href="#silhouette" transform="translate(1094 264) scale(0.32)"/>
+    <use xlink:href="#silhouette" transform="translate(1106 266) scale(0.84)"/>
+    <use xlink:href="#silhouette" transform="translate(1129 271) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(1146 275) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(1161 278) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(1170 279) scale(0.71)"/>
+    <use xlink:href="#silhouette" transform="translate(1193 283) scale(0.92)"/>
+    <use xlink:href="#silhouette" transform="translate(1204 284) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(1219 285) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(1230 286) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(1239 287) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(1262 287) scale(0.66)"/>
+    <use xlink:href="#silhouette" transform="translate(1278 287) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(1293 287) scale(0.66)"/>
+    <use xlink:href="#silhouette" transform="translate(1310 286) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1328 284) scale(0.49)"/>
+    <use xlink:href="#silhouette" transform="translate(1341 283) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(1360 281) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1370 279) scale(0.47)"/>
+    <use xlink:href="#silhouette" transform="translate(1384 278) scale(0.41)"/>
+    <use xlink:href="#silhouette" transform="translate(1395 276) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(1409 274) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(1431 272) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(1452 269) scale(0.87)"/>
+    <use xlink:href="#silhouette" transform="translate(1473 267) scale(0.80)"/>
+    <use xlink:href="#silhouette" transform="translate(1483 266) scale(0.68)"/>
+    <use xlink:href="#silhouette" transform="translate(1492 266) scale(0.89)"/>
+    <use xlink:href="#silhouette" transform="translate(1514 265) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(1533 264) scale(0.67)"/>
+    <use xlink:href="#silhouette" transform="translate(1544 264) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1567 264) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1588 265) scale(0.84)"/>
+    <use xlink:href="#silhouette" transform="translate(1601 265) scale(0.41)"/>
+    <use xlink:href="#silhouette" transform="translate(1615 266) scale(1.05)"/>
+    <use xlink:href="#silhouette" transform="translate(1624 267) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1644 268) scale(0.48)"/>
+    <use xlink:href="#silhouette" transform="translate(1663 269) scale(1.06)"/>
+  </g>
+  <g fill="#445da3">
+    <polygon points="-50,361 -40,292 -23,295 -6,299 9,302 27,305 39,307 55,310 66,311 78,312 88,313 104,314 116,315 130,315 145,315 165,314 180,313 193,312 205,311 224,309 233,308 250,306 270,303 287,301 309,299 320,298 333,297 345,296 366,295 388,295 404,295 419,295 437,295 450,296 465,297 479,298 492,298 507,299 530,300 552,301 562,301 580,302 596,301 614,301 629,300 652,298 663,297 677,295 695,293 715,290 725,288 742,285 755,283 764,281 775,280 797,276 816,273 829,272 846,270 866,269 878,268 888,268 900,268 920,269 940,270 951,271 966,273 985,276 998,279 1007,280 1018,283 1036,286 1058,291 1079,296 1090,298 1102,300 1114,303 1124,304 1141,307 1163,310 1179,312 1198,313 1210,313 1230,314 1242,313 1257,313 1270,312 1285,311 1308,309 1321,308 1331,307 1353,304 1374,302 1386,301 1397,300 1415,298 1431,297 1442,297 1457,296 1467,296 1486,296 1498,296 1512,296 1522,296 1536,297 1555,298 1577,299 1589,300 1601,301 1614,301 1624,302 1638,302 1650,303 1668,303 1690,361"/>
+    <use xlink:href="#icedPine" transform="translate(-40 294) scale(0.57)"/>
+    <use xlink:href="#icedPine" transform="translate(-23 297) scale(0.91)"/>
+    <use xlink:href="#icedPine" transform="translate(-6 301) scale(0.56)"/>
+    <use xlink:href="#icedPine" transform="translate(9 304) scale(0.86)"/>
+    <use xlink:href="#icedPine" transform="translate(27 307) scale(0.94)"/>
+    <use xlink:href="#icedPine" transform="translate(39 309) scale(0.95)"/>
+    <use xlink:href="#icedPine" transform="translate(55 312) scale(0.71)"/>
+    <use xlink:href="#icedPine" transform="translate(66 313) scale(0.75)"/>
+    <use xlink:href="#icedPine" transform="translate(78 314) scale(1.17)"/>
+    <use xlink:href="#icedPine" transform="translate(88 315) scale(1.17)"/>
+    <use xlink:href="#icedPine" transform="translate(104 316) scale(0.59)"/>
+    <use xlink:href="#icedPine" transform="translate(116 317) scale(1.32)"/>
+    <use xlink:href="#icedPine" transform="translate(130 317) scale(1.22)"/>
+    <use xlink:href="#icedPine" transform="translate(145 317) scale(0.65)"/>
+    <use xlink:href="#icedPine" transform="translate(165 316) scale(0.78)"/>
+    <use xlink:href="#icedPine" transform="translate(180 315) scale(0.67)"/>
+    <use xlink:href="#icedPine" transform="translate(193 314) scale(0.90)"/>
+    <use xlink:href="#icedPine" transform="translate(205 313) scale(0.90)"/>
+    <use xlink:href="#icedPine" transform="translate(224 311) scale(1.23)"/>
+    <use xlink:href="#icedPine" transform="translate(233 310) scale(1.11)"/>
+    <use xlink:href="#icedPine" transform="translate(250 308) scale(1.09)"/>
+    <use xlink:href="#icedPine" transform="translate(270 305) scale(0.58)"/>
+    <use xlink:href="#icedPine" transform="translate(287 303) scale(0.76)"/>
+    <use xlink:href="#icedPine" transform="translate(309 301) scale(0.71)"/>
+    <use xlink:href="#icedPine" transform="translate(320 300) scale(0.93)"/>
+    <use xlink:href="#icedPine" transform="translate(333 299) scale(0.86)"/>
+    <use xlink:href="#icedPine" transform="translate(345 298) scale(0.53)"/>
+    <use xlink:href="#icedPine" transform="translate(366 297) scale(1.09)"/>
+    <use xlink:href="#icedPine" transform="translate(388 297) scale(0.91)"/>
+    <use xlink:href="#icedPine" transform="translate(404 297) scale(0.93)"/>
+    <use xlink:href="#icedPine" transform="translate(419 297) scale(0.52)"/>
+    <use xlink:href="#icedPine" transform="translate(437 297) scale(1.17)"/>
+    <use xlink:href="#icedPine" transform="translate(450 298) scale(1.04)"/>
+    <use xlink:href="#icedPine" transform="translate(465 299) scale(0.60)"/>
+    <use xlink:href="#icedPine" transform="translate(479 300) scale(0.54)"/>
+    <use xlink:href="#icedPine" transform="translate(492 300) scale(1.22)"/>
+    <use xlink:href="#icedPine" transform="translate(507 301) scale(0.95)"/>
+    <use xlink:href="#icedPine" transform="translate(530 302) scale(0.83)"/>
+    <use xlink:href="#icedPine" transform="translate(552 303) scale(0.79)"/>
+    <use xlink:href="#icedPine" transform="translate(562 303) scale(0.70)"/>
+    <use xlink:href="#icedPine" transform="translate(580 304) scale(0.65)"/>
+    <use xlink:href="#icedPine" transform="translate(596 303) scale(1.29)"/>
+    <use xlink:href="#icedPine" transform="translate(614 303) scale(1.22)"/>
+    <use xlink:href="#icedPine" transform="translate(629 302) scale(1.18)"/>
+    <use xlink:href="#icedPine" transform="translate(652 300) scale(1.26)"/>
+    <use xlink:href="#icedPine" transform="translate(663 299) scale(1.18)"/>
+    <use xlink:href="#icedPine" transform="translate(677 297) scale(1.40)"/>
+    <use xlink:href="#icedPine" transform="translate(695 295) scale(0.65)"/>
+    <use xlink:href="#icedPine" transform="translate(715 292) scale(0.56)"/>
+    <use xlink:href="#icedPine" transform="translate(725 290) scale(1.20)"/>
+    <use xlink:href="#icedPine" transform="translate(742 287) scale(0.93)"/>
+    <use xlink:href="#icedPine" transform="translate(755 285) scale(1.01)"/>
+    <use xlink:href="#icedPine" transform="translate(764 283) scale(1.08)"/>
+    <use xlink:href="#icedPine" transform="translate(775 282) scale(0.95)"/>
+    <use xlink:href="#icedPine" transform="translate(797 278) scale(0.76)"/>
+    <use xlink:href="#icedPine" transform="translate(816 275) scale(0.54)"/>
+    <use xlink:href="#icedPine" transform="translate(829 274) scale(0.71)"/>
+    <use xlink:href="#icedPine" transform="translate(846 272) scale(1.20)"/>
+    <use xlink:href="#icedPine" transform="translate(866 271) scale(1.20)"/>
+    <use xlink:href="#icedPine" transform="translate(878 270) scale(1.29)"/>
+    <use xlink:href="#icedPine" transform="translate(888 270) scale(1.08)"/>
+    <use xlink:href="#icedPine" transform="translate(900 270) scale(1.25)"/>
+    <use xlink:href="#icedPine" transform="translate(920 271) scale(0.67)"/>
+    <use xlink:href="#icedPine" transform="translate(940 272) scale(0.73)"/>
+    <use xlink:href="#icedPine" transform="translate(951 273) scale(0.54)"/>
+    <use xlink:href="#icedPine" transform="translate(966 275) scale(0.78)"/>
+    <use xlink:href="#icedPine" transform="translate(985 278) scale(0.54)"/>
+    <use xlink:href="#icedPine" transform="translate(998 281) scale(0.92)"/>
+    <use xlink:href="#icedPine" transform="translate(1007 282) scale(0.93)"/>
+    <use xlink:href="#icedPine" transform="translate(1018 285) scale(0.53)"/>
+    <use xlink:href="#icedPine" transform="translate(1036 288) scale(1.03)"/>
+    <use xlink:href="#icedPine" transform="translate(1058 293) scale(1.07)"/>
+    <use xlink:href="#icedPine" transform="translate(1079 298) scale(1.15)"/>
+    <use xlink:href="#icedPine" transform="translate(1090 300) scale(1.40)"/>
+    <use xlink:href="#icedPine" transform="translate(1102 302) scale(1.12)"/>
+    <use xlink:href="#icedPine" transform="translate(1114 305) scale(1.05)"/>
+    <use xlink:href="#icedPine" transform="translate(1124 306) scale(1.36)"/>
+    <use xlink:href="#icedPine" transform="translate(1141 309) scale(0.60)"/>
+    <use xlink:href="#icedPine" transform="translate(1163 312) scale(0.67)"/>
+    <use xlink:href="#icedPine" transform="translate(1179 314) scale(1.00)"/>
+    <use xlink:href="#icedPine" transform="translate(1198 315) scale(1.10)"/>
+    <use xlink:href="#icedPine" transform="translate(1210 315) scale(1.14)"/>
+    <use xlink:href="#icedPine" transform="translate(1230 316) scale(0.98)"/>
+    <use xlink:href="#icedPine" transform="translate(1242 315) scale(0.82)"/>
+    <use xlink:href="#icedPine" transform="translate(1257 315) scale(1.20)"/>
+    <use xlink:href="#icedPine" transform="translate(1270 314) scale(1.17)"/>
+    <use xlink:href="#icedPine" transform="translate(1285 313) scale(0.79)"/>
+    <use xlink:href="#icedPine" transform="translate(1308 311) scale(0.79)"/>
+    <use xlink:href="#icedPine" transform="translate(1321 310) scale(0.75)"/>
+    <use xlink:href="#icedPine" transform="translate(1331 309) scale(0.81)"/>
+    <use xlink:href="#icedPine" transform="translate(1353 306) scale(1.28)"/>
+    <use xlink:href="#icedPine" transform="translate(1374 304) scale(0.94)"/>
+    <use xlink:href="#icedPine" transform="translate(1386 303) scale(1.25)"/>
+    <use xlink:href="#icedPine" transform="translate(1397 302) scale(1.32)"/>
+    <use xlink:href="#icedPine" transform="translate(1415 300) scale(0.66)"/>
+    <use xlink:href="#icedPine" transform="translate(1431 299) scale(1.24)"/>
+    <use xlink:href="#icedPine" transform="translate(1442 299) scale(1.06)"/>
+    <use xlink:href="#icedPine" transform="translate(1457 298) scale(0.73)"/>
+    <use xlink:href="#icedPine" transform="translate(1467 298) scale(0.96)"/>
+    <use xlink:href="#icedPine" transform="translate(1486 298) scale(1.04)"/>
+    <use xlink:href="#icedPine" transform="translate(1498 298) scale(0.75)"/>
+    <use xlink:href="#icedPine" transform="translate(1512 298) scale(1.11)"/>
+    <use xlink:href="#icedPine" transform="translate(1522 298) scale(0.96)"/>
+    <use xlink:href="#icedPine" transform="translate(1536 299) scale(1.12)"/>
+    <use xlink:href="#icedPine" transform="translate(1555 300) scale(1.33)"/>
+    <use xlink:href="#icedPine" transform="translate(1577 301) scale(1.25)"/>
+    <use xlink:href="#icedPine" transform="translate(1589 302) scale(1.38)"/>
+    <use xlink:href="#icedPine" transform="translate(1601 303) scale(1.32)"/>
+    <use xlink:href="#icedPine" transform="translate(1614 303) scale(0.85)"/>
+    <use xlink:href="#icedPine" transform="translate(1624 304) scale(0.99)"/>
+    <use xlink:href="#icedPine" transform="translate(1638 304) scale(1.10)"/>
+    <use xlink:href="#icedPine" transform="translate(1650 305) scale(1.32)"/>
+    <use xlink:href="#icedPine" transform="translate(1668 305) scale(1.16)"/>
+  </g>
+</g>
+</defs>
+<defs>
+ <linearGradient id="stone" x1="0" x2=".28" y1="0" y2="1">
+  <stop stop-color="#213676"/><stop offset=".23" stop-color="#335baf"/><stop offset="1" stop-color="#1b2350"/>
+ </linearGradient>
+ <linearGradient id="pool" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#7df9ff"/><stop offset=".52" stop-color="#1488dd"/><stop offset="1" stop-color="#1547a6"/></linearGradient>
+ <path id="spur" d="M25 300 415 105H435V110H445V120H455V150H465V200H475V235H485V265H495V285H505V295H515V300Z"/>
+ <clipPath id="snowFace"><use xlink:href="#spur"/></clipPath>
+ <clipPath id="partial"><rect x="675" y="0" width="1040" height="340"/></clipPath>
+ <pattern id="shale" width="138" height="40" patternUnits="userSpaceOnUse" y="300">
+  <path d="M0 0H138V40H0Z" fill="#121d46"/>
+  <path d="M0 10H138V18L113 28 107 34 85 40 95 27 68 31 50 40H38L62 21 47 26 30 25 17 36 0 38Z" fill="#294280"/>
+  <path d="m0 16 22-4 5 7-15 12 3-7L0 28Zm57 11 19-9 24-2-22 8Zm46 4 25-16 3 6Z" fill="#4565b1"/>
+  <path fill="#9adfff" d="M0 4H138V11L123 14 120 23 116 14 101 19 88 16 72 16 67 22 62 13 54 14 48 26 44 14 28 12 16 15 0 11Z"/>
+  <path fill="#fffdfb" d="M0 0H138V8L112 10 101 13 90 8 61 10 54 9 47 16 45 9 21 8 14 10 0 8Z"/>
+ </pattern>
+ <g id="snowJump">
+  <use xlink:href="#spur" fill="url(#stone)" stroke="none"/>
+  <g clip-path="url(#snowFace)">
+   <path fill="#1b3270" d="m55 302 143-75-47 45 105-53-31 42 167-86-104 93-58 17 18-21-66 37Zm286 4 53-59 30-10-25 34 52-28-28 44-33 20Z"/>
+   <path fill="#4a80c1" d="m92 287 67-36-19 18Zm59 10 92-58-34 40 84-52-28 6 76-49-33 35-68 33 8-11-25 28Zm141-27 53-56 37-21-16 22 54-30-63 56 6-16Zm81-79 32-33-4 11 30-19-19 25Z"/>
+   <path fill="#85cafd" d="m138 269 31-22-9 11Zm55 18 49-41-12 16Zm59-46 51-34-16 18Zm73-10 34-28-6 10Zm53-46 38-41-9 19ZM341 269l41-28-18 17Zm66-56 18-18-8 16Z"/>
+   <path fill="#16224d" d="M427 117 458 98 524 303H392L417 276 409 267 434 244 423 203 441 179 433 155Z"/>
+   <path fill="#364980" d="m440 129 12 47-8 42-11-18 13-27Zm4 89 16-14 3 21-14 14-16 1Zm10 29 24-16-8 32-19 10-19 1Zm18 23 20-6-4 21-30 8Z"/>
+   <path fill="#6080cc" d="m429 204 17-28-2 17Zm8 29 19-22-4 15Zm-6 30 36-19-15 16Zm35 24 22-19-10 16Z"/>
+   <path fill="#9eddff" d="M23 299 415 105H435L467 128 479 176 462 161 457 143 448 151 442 128 427 127 419 157 411 130 371 150 359 149 350 158 324 169 308 195 307 177 220 222 201 225 191 248 185 239 168 253 155 252 126 271 94 283 58 306Z"/>
+   <path fill="#fffdf8" d="M21 302 415 105H435V110H445V120H455V129L444 122 432 121 426 114 419 119 415 131 408 120 386 134 363 142 349 152 310 166 293 181 291 174 214 215 198 220 181 231 164 235 85 277 81 283 49 302Z"/>
+   <path d="M432 106 438 111 446 112 449 121 454 122 455 150H465V200H475V235H485V265H495V285H505V295H515" fill="none" stroke="#76a4ed" stroke-width="6"/>
+  </g>
+ </g>
+ <pattern id="wave" viewBox="0 300 80 40" width="80" height="40" patternUnits="userSpaceOnUse" x="515" y="300">
+  <path fill="url(#pool)" d="M-1 312Q10 307 30 315T70 315L81 312V343H-1Z"/>
+  <path d="M-1 312Q10 307 30 315T70 315L81 312" fill="none" stroke="#bafcff" stroke-width="3"/>
+  <path fill="#32d9ff" d="m-4 320 22-3 15 5-12-1-19 2ZM20 334l36-6 18 2-17 3Z"/>
+  <path fill="#d2fff9" d="m-1 330 13-4 7 2Zm51-7 12-1 9-4-7 6Z"/>
+ </pattern>
+ <g id="snowTrack">
+  <path fill="url(#wave)" d="M515 300H675V340H515ZM995 300H1155V340H995ZM1475 300H1730V340H1475Z"/>
+  <path fill="url(#shale)" d="M0 300H515V340H0ZM675 300H995V340H675ZM1155 300H1475V340H1155Z"/>
+  <use xlink:href="#snowJump"/>
+  <g clip-path="url(#partial)"><use xlink:href="#snowJump" x="480"/></g>
+  <g clip-path="url(#partial)" transform="translate(480 0)"><use xlink:href="#snowJump" x="480"/></g>
+  <path d="M677.5 219V300M1157.5 219V300" fill="none" stroke="#162b67" stroke-width="5"/>
+  <path fill="#b9ecff" d="m675 215 11-2-7 37-4-5Zm480 0 11-2-7 37-4-5Z"/>
+ </g>
+</defs>
+<defs>
+  <!-- Hand-drawn motocross bike, axle centres 80 units apart. -->
+  <g id="tyre">
+    <circle r="19" fill="#101d30" stroke="#101d30" stroke-width="2.8" stroke-dasharray="3.1 2.3"/>
+    <circle r="15" fill="none" stroke="#394857" stroke-width="1.7"/>
+    <circle r="12.4" fill="#d2edde" stroke="#101d30" stroke-width="1.8"/>
+    <path d="M-12 0H12 M0-12V12 M-8.5-8.5 8.5 8.5 M-8.5 8.5 8.5-8.5 M-11-4 11 4 M-11 4 11-4 M-4-11 4 11 M4-11-4 11" fill="none" stroke="#367079" stroke-width="1.1"/>
+    <circle r="12.1" fill="none" stroke="#fff9db" stroke-width="1.4"/>
+    <circle r="5.8" fill="#254154" stroke="#102033" stroke-width="1.8"/>
+    <circle r="2" fill="#ffe59e"/>
+    <path d="M-15-6Q-10-17 1-16" stroke="#6b8491" stroke-width="1.3" fill="none"/>
+  </g>
+  <g id="frame" stroke="#101d30" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#tyre" transform="scale(.856)"/>
+    <use xlink:href="#tyre" transform="translate(80 0) scale(.856)"/>
+    <!-- Swingarm, motor, chain and exhaust -->
+    <path d="M-1-2 34-15 44-10 34-5 0 2Z" fill="#91a5a2" stroke-width="2.3"/>
+    <path d="M0 5 38 1M-4-3 32-13" stroke-width="1.6"/>
+    <path d="M-12-26 5-28 32-18 37-6 55-5 63-17 59-33 10-34Z" fill="#152739" stroke-width="2.8"/>
+    <path d="m27-17 13 3 10-10 6 3-4 13-14 3-8-4Z" fill="#93bcb4" stroke-width="1.7"/>
+    <path d="M45-22 52-20M44-19 51-17M43-16 50-14" stroke-width="1.5"/>
+    <path d="M57-21Q68-7 52-4L37-3" stroke="#0d1b2c" fill="none" stroke-width="5.6"/>
+    <path d="M57-21Q68-7 52-4L37-3" stroke="#fab945" fill="none" stroke-width="2.6"/>
+    <path d="M0 0 33-10M14-22 4-2" stroke="#152336" stroke-width="5"/>
+    <path d="M0 0 32-10" stroke="#e9e9c5" stroke-width="2"/>
+    <circle cx="34" cy="-9" r="6" fill="#617580" stroke-width="2.3"/>
+    <path d="M59-38 66-13M62-27 79 0" fill="none" stroke-width="6.8"/>
+    <path d="M61-34 79 0" fill="none" stroke="#fff0b0" stroke-width="2.9"/>
+    <path d="M71-15 80 0" stroke="#ed9636" stroke-width="4.3"/>
+    <path d="M-16-29 -6-32 13-32 30-29 47-32 58-38 63-33 57-24 34-20 23-19 10-26Z" fill="currentColor" stroke-width="2.8"/>
+    <path d="M-12-28 9-27 19-23 13-20 0-23-12-24Z" fill="#637687" stroke-width="1.9"/>
+    <path d="M-10-30 6-30 18-27" fill="none" stroke="#ffe0a2" stroke-width="1.7"/>
+    <path d="m8-33 28 1 11-3-3 6-14 3-12-2Z" fill="#102138" stroke-width="1.3"/>
+    <path d="m15-27 20 1-5 7-7 1Z" fill="#fff5c9" stroke-width="1.6"/>
+    <path d="m43-26 14-7-6 6Z" fill="#fff5cf" stroke="none"/>
+    <path d="M59-42 68-43 73-32 66-29Z" fill="#fff1c8" stroke-width="2"/>
+    <path d="m66-24 13-4 15 3 6 4-19-2-11 3Z" fill="currentColor" stroke-width="2.3"/>
+    <path d="m75-25 7-1 8 2" stroke="#fff6c2" stroke-width="1.1" fill="none"/>
+    <path d="M62-33 57-47 62-49M59-47C71-50 73-46 72-40" fill="none" stroke-width="2.2"/>
+    <!-- Rider in a tucked stance, with a separate knee, boot and gauntlet -->
+    <path d="M21-49 37-49 50-31 46-26 29-34 21-40Z" fill="#1c4056" stroke-width="2.7"/>
+    <path d="M20-48Q25-52 35-48L47-33 42-24 35-16 26-21 34-31 21-34Q14-38 20-48Z" fill="#fff2c7" stroke-width="2.7"/>
+    <path d="m21-45 8 3 10 12-10-5-8-3Z" fill="#93b9bd" stroke="none"/>
+    <path d="m30-26 10 3-5 12 6 3-1 3-14-1-3-5Z" fill="#1c334b" stroke-width="2.6"/>
+    <path d="m27-20 8 2m-9 3 7 2" stroke="#fff2c7" stroke-width="2.3"/>
+    <path d="m39-35 9 2-1 6-5 3-5-4Z" fill="currentColor" stroke-width="1.9"/>
+  </g>
+  <g id="bike" stroke="#101d30" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#frame"/>
+    <path d="M18-46 21-59Q24-71 36-73L45-68 42-58 35-47 35-42 24-43Z" fill="currentColor" stroke-width="3"/>
+    <path d="m22-56 4-9 8-4-6 7 8-2-6 7-2 12-7-3Z" fill="#0c233c" stroke="none" opacity=".42"/>
+    <path d="m21-52 15 3-1 4-15-3Z" fill="#fff7d9" stroke="none"/>
+    <path d="M34-69Q38-73 43-68L49-59 60-51 56-46 42-52 34-61" fill="currentColor" stroke-width="2.8"/>
+    <path d="m44-59 5-2 5 5-5 5-4-2Z" fill="#fff3cd" stroke="none"/>
+    <path d="m55-53 7 1 2 5-5 3-5-4Z" fill="#243548" stroke-width="2"/>
+    <use xlink:href="#helmet"/>
+  </g>
+  <g id="helmet">
+    <path d="m36-70 2-7 9 2-3 7-4 2Z" fill="#d06c39" stroke-width="2"/>
+    <path d="M35-73Q30-82 36-88Q42-94 51-90L59-83 55-78 57-71 50-68 42-71Z" fill="#fff9df" stroke-width="2.8"/>
+    <path d="M35-82Q38-91 46-89L51-86 41-86 35-79Z" fill="currentColor" stroke="none"/>
+    <path d="M34-80 46-78 45-74 36-76Z" fill="currentColor" stroke="none"/>
+    <path d="m44-83 14 1-4 6-8-1Z" fill="#101e31" stroke-width="1.6"/>
+    <path d="m48-81 8 .1-4 2.8h-4Z" fill="#fabc31" stroke="none"/>
+    <path d="m42-85 17-1 5 4-17-1Z" fill="currentColor" stroke-width="1.9"/>
+    <path d="m49-73 6 1" stroke-width="1.4"/>
+  </g>
+</defs>
+<defs>
+  <path id="hud0" fill-rule="evenodd" d="M5 0H20V27L15 32H0V5ZM8 6L6 8V26H12L14 24V6Z"/>
+  <path id="hudOne" d="M0 5L8 0H15V26H20V32H0V26H8V8L0 12Z"/>
+  <path id="hudTwo" d="M0 5L5 0H20V14L15 19H8L6 21V26H20V32H0V18L5 13H12L14 11V6H8L6 8V10H0Z"/>
+  <path id="hudFour" d="M0 0H6V14H14V0H20V32H14V20H5L0 15Z"/>
+  <path id="hudFive" d="M0 0H20V6H6V13H15L20 18V27L15 32H0V26H12L14 24V21L12 19H0Z"/>
+  <path id="hudColon" d="M0 8H6V14H0ZM0 19H6V25H0Z"/>
+  <g id="hudEmpty">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hud0" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hud0" x="58"/>
+    <use xlink:href="#hud0" x="82"/>
+  </g>
+  <g id="hudTime1">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTwo" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hudFive" x="58"/>
+    <use xlink:href="#hudTwo" x="82"/>
+  </g>
+  <g id="hudSum1">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTime1" x="24"/>
+  </g>
+  <g id="hudTime2">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTwo" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hudFive" x="58"/>
+    <use xlink:href="#hudFour" x="82"/>
+  </g>
+  <g id="hudSum2">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTime2" x="24"/>
+  </g>
+  <path id="hudT" d="M0 0H10V2.6H6.5V12H3.5V2.6H0Z"/>
+  <path id="hudI" d="M0 0H3V12H0Z"/>
+  <path id="hudM" d="M0 0H3L6 5L9 0H12V12H9.2V4.8L6 9.6L2.8 4.8V12H0Z"/>
+  <path id="hudE" d="M0 0H9V2.5H3V4.7H8.5V7.2H3V9.5H9V12H0Z"/>
+  <path id="hudO" fill-rule="evenodd" d="M2 0H10V10L8 12H0V2ZM3 2.5V9.5H7V2.5Z"/>
+  <path id="hudA" fill-rule="evenodd" d="M0 12L4 0H8L12 12H8.8L8.1 9.6H3.9L3.2 12ZM4.6 7.3H7.4L6 2.7Z"/>
+  <path id="hudL" d="M0 0H3V9.4H9V12H0Z"/>
+  <g id="hudTimeWord">
+    <use xlink:href="#hudT"/>
+    <use xlink:href="#hudI" x="13"/>
+    <use xlink:href="#hudM" x="19"/>
+    <use xlink:href="#hudE" x="34"/>
+  </g>
+  <g id="hudTotalWord">
+    <use xlink:href="#hudT"/>
+    <use xlink:href="#hudO" x="13"/>
+    <use xlink:href="#hudT" x="26"/>
+    <use xlink:href="#hudA" x="37"/>
+    <use xlink:href="#hudL" x="51"/>
+    <use xlink:href="#hudTimeWord" x="68"/>
+  </g>
+  <g id="hudDial">
+    <path d="M152.6 60.1Q155.4 52.3 160.4 46.2L184.7 52.9L179 62.9Z" fill="#64dcff"/>
+    <path d="M162.6 43.8Q169.2 36.7 177.5 32.1L196.9 42.7L186.2 51.2Z" fill="#64ece7"/>
+    <path d="M180.8 30.2Q190.4 25 201.3 21.6L214.1 35.2L199.3 41.3Z" fill="#7ceab0"/>
+    <path d="M205.5 20.4Q217 17.1 229.7 15.9L234.5 31.1L217.1 34.3Z" fill="#bee677"/>
+    <path d="M234.3 15.5Q247 14.5 259.7 15.5L256.1 30.7H237.9Z" fill="#ffe466"/>
+    <path d="M264.3 15.9Q277 17.1 288.5 20.4L276.9 34.3L259.5 31.1Z" fill="#ffca4c"/>
+    <path d="M292.7 21.6Q303.6 25 313.2 30.2L294.7 41.3L279.9 35.2Z" fill="#ffa445"/>
+    <path d="M316.5 32.1Q324.8 36.7 331.4 43.8L307.8 51.2L297.1 42.7Z" fill="#ff7638"/>
+    <path d="M333.6 46.2Q338.6 52.3 341.4 60.1L315 62.9L309.3 52.9Z" fill="#fa5035"/>
+    <path d="M188.6 59.1L195.9 60.5M197.3 49.3L203.5 51.9M210.9 41.5L215.4 45.1M228 36.5L230.4 40.7M247 34.8V39.2M266 36.5L263.6 40.7M283.1 41.5L278.6 45.1M296.7 49.3L290.5 51.9" fill="none" stroke="#9ed0e3" stroke-width="2.4"/>
+    <path d="M230 63L248 58L343 52L249 68L230 69Z" fill="#f6fcff" stroke="#103651" stroke-width="1.8"/>
+    <circle cx="247" cy="63" r="9" fill="#f6fcff"/>
+    <circle cx="247" cy="63" r="4.3" fill="#103651"/>
+  </g>
+  <g id="hudBase">
+    <path fill="#103651" d="M0 0H1520V86H0Z"/>
+    <path d="M1029 11L1018 75M1237 11L1226 75" stroke="#5686a3" stroke-width="2.5" fill="none"/>
+    <path d="M508 26L502 60M634 26L628 60M760 26L754 60M886 26L880 60" fill="none" stroke="#3e6e8d" stroke-width="2"/>
+    <g transform="translate(392 27) skewX(-9)">
+      <path d="M-1 40H101L96 44H-1Z" fill="#84f6ff"/>
+      <g fill="#b4d6e9">
+        <use xlink:href="#hudEmpty" x="126"/>
+        <use xlink:href="#hudEmpty" x="252"/>
+        <use xlink:href="#hudEmpty" x="378"/>
+        <use xlink:href="#hudEmpty" x="504"/>
+      </g>
+    </g>
+    <g fill="#b6dbef">
+      <use xlink:href="#hudTimeWord" transform="translate(1107 9) skewX(-9)"/>
+      <use xlink:href="#hudTotalWord" transform="translate(1323 9) skewX(-9)"/>
+    </g>
+  </g>
+  <g id="hud1">
+    <use xlink:href="#hudBase"/>
+    <use xlink:href="#hudDial"/>
+    <path d="M375 11L364 75" stroke="#5686a3" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#hudTime1" fill="#84f6ff" transform="translate(392 27) skewX(-9)"/>
+    <g fill="#f6fcff">
+      <use xlink:href="#hudTime1" transform="translate(1059 29) skewX(-9) scale(1.42)"/>
+      <use xlink:href="#hudSum1" transform="translate(1291 29) skewX(-9) scale(1.42)"/>
+    </g>
+    <path d="M0 0H138L114 86H0Z" fill="#fa5035"/>
+    <g fill="#f6fcff" transform="translate(33 14) skewX(-15) scale(1.8)">
+      <use xlink:href="#hud0"/>
+      <use xlink:href="#hudOne" x="24"/>
+    </g>
+  </g>
+  <g id="hud2">
+    <use xlink:href="#hudBase"/>
+    <use xlink:href="#hudDial" transform="translate(9 0) scale(.67 1)"/>
+    <path d="M383 11L372 75" stroke="#5686a3" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#hudTime1" fill="#84f6ff" transform="translate(392 27) skewX(-9)"/>
+    <g fill="#f6fcff">
+      <use xlink:href="#hudTime2" transform="translate(1059 29) skewX(-9) scale(1.42)"/>
+      <use xlink:href="#hudSum2" transform="translate(1291 29) skewX(-9) scale(1.42)"/>
+    </g>
+    <path d="M0 0H105L86 86H0Z" fill="#25cbdf"/>
+    <g fill="#103651" transform="translate(24 16) skewX(-12) scale(1.36 1.68)">
+      <use xlink:href="#hud0"/>
+      <use xlink:href="#hudTwo" x="24"/>
+    </g>
+  </g>
+</defs>
+<rect width="1520" height="855" fill="#08314c"/>
+<use xlink:href="#hud1" y="0"/>
+<g transform="translate(0 87.5)">
+ <g clip-path="url(#window)">
+ <use xlink:href="#glacierSky"/>
+ <use xlink:href="#alps" x="0"/>
+ <use xlink:href="#woodland" x="0"/>
+ <use xlink:href="#snowTrack" x="0"/>
+ </g>
+ <use xlink:href="#bike" color="#ff421c" transform="matrix(.875 -.4375 .4375 .875 280 155)"/>
+</g>
+<use xlink:href="#hud2" y="427.5"/>
+<g transform="translate(0 515)">
+ <g clip-path="url(#window)">
+ <use xlink:href="#glacierSky"/>
+ <use xlink:href="#alps" x="-16"/>
+ <use xlink:href="#woodland" x="-42"/>
+ <use xlink:href="#snowTrack" x="-195"/>
+ </g>
+ <use xlink:href="#bike" color="#1fe4ff" transform="matrix(.875 -.4375 .4375 .875 280 35)"/>
+</g>
+</svg>

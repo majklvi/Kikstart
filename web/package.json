@@ -1,0 +1,22 @@
+{
+  "name": "kikstart-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:data": "node scripts/prepare.mjs",
+    "dev": "npm run prepare:data && vite",
+    "build": "npm run prepare:data && tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "music": "npm run prepare:data && node scripts/listen.mjs && node scripts/listen.mjs --full",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test:e2e": "playwright test",
+    "test": "npm run prepare:data && vitest run"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0",
+    "@types/node": "^22.15.0",
+    "esbuild": "0.25.12",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.0",
+    "vitest": "^3.2.6"
+  }
+}

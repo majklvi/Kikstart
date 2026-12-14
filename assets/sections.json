@@ -1,0 +1,16 @@
+{
+  "assets/logic/columns.bin": "0x800",
+  "assets/logic/weather.bin": "0xd00",
+  "assets/logic/colors.bin": "0x1460",
+  "assets/logic/music-hud.bin": "0x1ba8",
+  "assets/logic/frames.bin": "0x2090",
+  "assets/logic/tables.bin": "0x21d0",
+  "assets/logic/pitch.bin": "0x2de0",
+  "assets/logic/sprites-font-tiles.bin": "0x5f40",
+  "assets/logic/random.bin": "0x8973",
+  "assets/logic/decor.bin": "0x8f43",
+  "assets/logic/course.bin": "0x8fb8",
+  "assets/logic/setup.bin": "0x90c2",
+  "assets/logic/physics.bin": "0x92b8",
+  "assets/tracks/courses.bin": "0xa400"
+}

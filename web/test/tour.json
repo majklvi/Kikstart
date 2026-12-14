@@ -1,0 +1,122 @@
+{
+  "A": {
+    "steps": 3103,
+    "path": "0dee626c401acf53a81d39eae44d305cebd221372c772a3e933422e3be0b97bb",
+    "final": "fbfc0000ae4e00000808000022251c25201f221c2522"
+  },
+  "B": {
+    "steps": 2724,
+    "path": "eaf506c7b427928a66fad207f2f92384a6af3bda875781bad7c64d65b8e381b7",
+    "final": "fcff00000e0c00000808000022221c2022201f1c231e"
+  },
+  "C": {
+    "steps": 2162,
+    "path": "fba8e078eb9f1f10720455e81c149b73fd2063f8e907db9d414a7b4fa82eec94",
+    "final": "fcff0000744e00000808000021231c201e1f201c241e"
+  },
+  "D": {
+    "steps": 2787,
+    "path": "91d5d669f83fa5a04a2eda651935c8842a444a9b6b54995f004dcdffb0f6a25b",
+    "final": "fffd0000b8f880b008080000231e1c21201f201c2222"
+  },
+  "E": {
+    "steps": 3121,
+    "path": "8bded11adcae8cbeae8f2eef0727ea2117ec92526e8040b1a15a344f444068f9",
+    "final": "fafa0000a41600000808000023251c202020201c201e"
+  },
+  "F": {
+    "steps": 2842,
+    "path": "661243ee8686b628bde82b2d08460a570a517433f4201c8ad77a97bbf8f1206c",
+    "final": "f9ff0000485a00000808000022221c1e241f241c1c24"
+  },
+  "G": {
+    "steps": 2978,
+    "path": "2c9b78145102864e8cd200641570ad9946bdc081cc03563559862907a6593126",
+    "final": "fbfc0000b8ba00e00808000023231c251e201d1c1d20"
+  },
+  "H": {
+    "steps": 2786,
+    "path": "af514901ded95869a09910e558ba501a020bd1a292651569951771321bf15c8c",
+    "final": "fdfc0000e02e000008080000221e1c2522201e1c1f1c"
+  },
+  "I": {
+    "steps": 4123,
+    "path": "b3af92c75a6c2c73bd456a5de0af095978f37391f03cac32efea64df8c42526f",
+    "final": "fdfc000070d000000808000025221c1e1c221e1c2024"
+  },
+  "J": {
+    "steps": 2808,
+    "path": "1e290ed7cdd950dd55c6b6aa4d0637ec0a1c936936551198d39cda4f517c0dda",
+    "final": "fbfb0000a4ecc00005080000231f1c1c1c20251c2324"
+  },
+  "K": {
+    "steps": 2787,
+    "path": "48555a199c05add662a653cb81ed057fca8ae7b99ea91e4de89bc29335348e04",
+    "final": "fafa00004078000000000000241d1c212420241c1f1c"
+  },
+  "L": {
+    "steps": 2239,
+    "path": "73f9e4580375f48e539c0387b474c51450b7f236a14579272019414e37559d35",
+    "final": "fafc00002cb600000008000021241c1c221f1e1c201c"
+  },
+  "M": {
+    "steps": 2738,
+    "path": "3aec9e78e22d68eaf6e4fb6b902031aafea1f579c47b57b0cd01aeb579828f9d",
+    "final": "fafc000094e200000808000022251c1f1c1f1c1c1c20"
+  },
+  "N": {
+    "steps": 2738,
+    "path": "5f5fb11d8e86eb6763fdb90aa26f23e460893ed5666e41475e5a3d7c8fac8fb3",
+    "final": "fbfb00005c32000008080000231e1c202020231c211e"
+  },
+  "O": {
+    "steps": 1866,
+    "path": "e4057b99915ba1cef2bd580702678ed28edef7a2262eb7b2ab2a83bca8f70b3c",
+    "final": "fafa00006c08000000000000201e1c211e201f1c2022"
+  },
+  "P": {
+    "steps": 2602,
+    "path": "4c63b79448de796edbf400142b931531e9b2230a1767271624f633e42f67af35",
+    "final": "fafa00000c0a000000000000231f1c252221211c1e20"
+  },
+  "Q": {
+    "steps": 2078,
+    "path": "bb6d9a1314864fc6692a66646c4ddb075338c161e62a9d82480bf4f47c142230",
+    "final": "ffff0000d44af8f80708000020211c222220241c1e1e"
+  },
+  "R": {
+    "steps": 2935,
+    "path": "0ccaac74924140810e7d33a8c7437d2a942e9f067243811247ad7987180a5237",
+    "final": "fafa000006d600e000080000231c1c2124211e1c1e22"
+  },
+  "S": {
+    "steps": 2858,
+    "path": "773ab4a58c98563af09b2f80e790c0c40fac7b7f558b1e18537f52aa7a034562",
+    "final": "f8fd00003e7a00b00808000023221c201e1f201c221e"
+  },
+  "T": {
+    "steps": 2628,
+    "path": "86a211d2bb06e52426e2e11cdf8374fc3d7363edd8e9dcebfe98b362ad7d22fa",
+    "final": "fafe0000aa4e00000808000022251c23221f221c211e"
+  },
+  "U": {
+    "steps": 3246,
+    "path": "a36ae7b6067270365533637542294bd6227d79f4b0e40b51ef5fcd4865a92605",
+    "final": "f8f80000dca600000808000023231c232221231c2324"
+  },
+  "V": {
+    "steps": 2572,
+    "path": "4b6cc3e748ecad295c8a1956d6e37977583d72724ca03c24423154c448849aa2",
+    "final": "fafa00000a9200000808000022241c201c221e1c1c1c"
+  },
+  "W": {
+    "steps": 1924,
+    "path": "1ef77b4ea7323d336a420d4f40e49e89b55ee75a79f54fd17b67784effc386e9",
+    "final": "ffff0000803400000808000020201c1f1c20201c1c22"
+  },
+  "X": {
+    "steps": 2720,
+    "path": "303569a05f8ab2f125361738bb06e4aa95564e6e80d034d24d6dc3dc03126053",
+    "final": "f9f90000306e00000808000022221c252220251c2024"
+  }
+}

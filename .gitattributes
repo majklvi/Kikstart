@@ -1,0 +1,21 @@
+# Preserve byte-for-byte reference files, including measured CSV line endings.
+* text=auto eol=lf
+/analysis/** -text whitespace=cr-at-eol
+/assets/** -text whitespace=cr-at-eol
+*.bin binary
+*.ram binary
+*.prg binary
+*.sid binary
+*.wav binary
+*.png binary
+*.pal binary
+*.d64 binary
+*.D64 binary
+*.DAT binary
+*.COM binary
+*.ZIP binary
+*.GFX binary
+*.MAP binary
+*.MUS binary
+*.SFX binary
+*.BIN binary

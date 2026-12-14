@@ -1,0 +1,11 @@
+*.[dD]64
+*.[pP][rR][gG]
+*.ram
+**/game.bin
+/extracted/
+.work/
+.venv/
+__pycache__/
+node_modules/
+/dos/bin/
+/dos/KIKDOS.ZIP

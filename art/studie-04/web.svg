@@ -1,0 +1,675 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="name description" viewBox="0 0 1520 855" preserveAspectRatio="xMidYMid meet">
+<title id="name">Kikstart II · H · The Fire at Night · Jízda mezi plameny</title>
+<desc id="description">Pod srpkem měsíce skáče jezdec v oranžovém dresu mezi ohništi. Ve spodním pohledu jezdec v modrém zvedá přední kolo těsně u plamene. Oba pohledy zachycují snímek 1 587.</desc>
+<defs>
+ <clipPath id="window"><rect width="1520" height="340"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#020522"/><stop offset=".26" stop-color="#111041"/><stop offset=".56" stop-color="#3c2781"/><stop offset=".78" stop-color="#9152ac"/><stop offset="1" stop-color="#414581"/>
+ </linearGradient>
+ <radialGradient id="moonlight">
+   <stop stop-color="#c1bcef" stop-opacity=".46"/><stop offset=".36" stop-color="#6e6fdf" stop-opacity=".21"/><stop offset="1" stop-color="#6352d6" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="range" x2="0" y2="1">
+   <stop stop-color="#302370"/><stop offset="1" stop-color="#5553ae"/>
+ </linearGradient>
+ <path id="star" d="M0-12 1.7-2 9 0 1.7 2 0 12-1.6 1.8-9 0-1.6-2Z"/>
+ <g id="nightSky">
+  <rect width="1520" height="340" fill="url(#sky)"/>
+  <circle cx="993" cy="82" r="205" fill="url(#moonlight)"/>
+  <g>
+   <circle cx="2" cy="90" r="0.7" fill="#6f79cd"/>
+   <circle cx="149" cy="60" r="0.7" fill="#6f79cd"/>
+   <circle cx="639" cy="85" r="1.15" fill="#9195e1"/>
+   <circle cx="471" cy="107" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1129" cy="31" r="1.15" fill="#9195e1"/>
+   <circle cx="1240" cy="22" r="1.15" fill="#9195e1"/>
+   <circle cx="959" cy="160" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1417" cy="70" r="1.15" fill="#9195e1"/>
+   <circle cx="705" cy="53" r="1.15" fill="#9195e1"/>
+   <circle cx="78" cy="77" r="1.15" fill="#9195e1"/>
+   <circle cx="1440" cy="71" r="1.55" fill="#d8f6ff"/>
+   <circle cx="754" cy="125" r="1.55" fill="#d8f6ff"/>
+   <circle cx="368" cy="65" r="1.15" fill="#9195e1"/>
+   <circle cx="601" cy="36" r="1.55" fill="#d8f6ff"/>
+   <circle cx="541" cy="141" r="1.15" fill="#9195e1"/>
+   <circle cx="16" cy="10" r="1.15" fill="#9195e1"/>
+   <circle cx="1238" cy="19" r="0.7" fill="#6f79cd"/>
+   <circle cx="781" cy="93" r="0.7" fill="#6f79cd"/>
+   <circle cx="468" cy="133" r="0.7" fill="#6f79cd"/>
+   <circle cx="1034" cy="124" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1418" cy="51" r="1.15" fill="#9195e1"/>
+   <circle cx="162" cy="101" r="1.15" fill="#9195e1"/>
+   <circle cx="972" cy="40" r="1.15" fill="#9195e1"/>
+   <circle cx="305" cy="104" r="1.55" fill="#d8f6ff"/>
+   <circle cx="908" cy="95" r="1.55" fill="#d8f6ff"/>
+   <circle cx="206" cy="72" r="1.55" fill="#d8f6ff"/>
+   <circle cx="472" cy="143" r="0.7" fill="#6f79cd"/>
+   <circle cx="669" cy="139" r="0.7" fill="#6f79cd"/>
+   <circle cx="632" cy="114" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1290" cy="149" r="0.7" fill="#6f79cd"/>
+   <circle cx="1127" cy="138" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1331" cy="134" r="1.15" fill="#9195e1"/>
+   <circle cx="1158" cy="104" r="0.7" fill="#6f79cd"/>
+   <circle cx="540" cy="29" r="1.55" fill="#d8f6ff"/>
+   <circle cx="624" cy="152" r="1.15" fill="#9195e1"/>
+   <circle cx="495" cy="104" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1013" cy="37" r="0.7" fill="#6f79cd"/>
+   <circle cx="1435" cy="44" r="1.15" fill="#9195e1"/>
+   <circle cx="1288" cy="120" r="1.15" fill="#9195e1"/>
+   <circle cx="125" cy="154" r="1.15" fill="#9195e1"/>
+   <circle cx="436" cy="25" r="1.15" fill="#9195e1"/>
+   <circle cx="240" cy="134" r="0.7" fill="#6f79cd"/>
+   <circle cx="1343" cy="156" r="1.15" fill="#9195e1"/>
+   <circle cx="1276" cy="128" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1383" cy="159" r="0.7" fill="#6f79cd"/>
+   <circle cx="612" cy="75" r="1.15" fill="#9195e1"/>
+   <circle cx="161" cy="59" r="1.15" fill="#9195e1"/>
+   <circle cx="27" cy="91" r="1.15" fill="#9195e1"/>
+   <circle cx="17" cy="28" r="1.15" fill="#9195e1"/>
+   <circle cx="177" cy="21" r="1.15" fill="#9195e1"/>
+   <circle cx="93" cy="5" r="1.15" fill="#9195e1"/>
+   <circle cx="1149" cy="24" r="1.15" fill="#9195e1"/>
+   <circle cx="1035" cy="95" r="0.7" fill="#6f79cd"/>
+   <circle cx="1140" cy="60" r="0.7" fill="#6f79cd"/>
+   <circle cx="1044" cy="63" r="0.7" fill="#6f79cd"/>
+   <circle cx="607" cy="56" r="1.15" fill="#9195e1"/>
+   <circle cx="912" cy="74" r="1.15" fill="#9195e1"/>
+   <circle cx="807" cy="82" r="0.7" fill="#6f79cd"/>
+   <circle cx="1094" cy="65" r="0.7" fill="#6f79cd"/>
+   <circle cx="280" cy="30" r="1.15" fill="#9195e1"/>
+   <circle cx="858" cy="159" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1169" cy="107" r="1.15" fill="#9195e1"/>
+   <circle cx="983" cy="115" r="1.55" fill="#d8f6ff"/>
+   <circle cx="142" cy="59" r="1.15" fill="#9195e1"/>
+   <circle cx="715" cy="57" r="0.7" fill="#6f79cd"/>
+   <circle cx="1127" cy="48" r="0.7" fill="#6f79cd"/>
+   <circle cx="972" cy="103" r="0.7" fill="#6f79cd"/>
+   <circle cx="1056" cy="116" r="1.55" fill="#d8f6ff"/>
+   <circle cx="573" cy="130" r="0.7" fill="#6f79cd"/>
+   <circle cx="127" cy="85" r="0.7" fill="#6f79cd"/>
+   <circle cx="353" cy="150" r="1.55" fill="#d8f6ff"/>
+   <circle cx="949" cy="99" r="0.7" fill="#6f79cd"/>
+   <circle cx="499" cy="77" r="1.55" fill="#d8f6ff"/>
+   <circle cx="634" cy="99" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1420" cy="111" r="1.55" fill="#d8f6ff"/>
+   <circle cx="791" cy="85" r="0.7" fill="#6f79cd"/>
+   <circle cx="1094" cy="12" r="1.55" fill="#d8f6ff"/>
+   <circle cx="476" cy="60" r="1.55" fill="#d8f6ff"/>
+   <circle cx="930" cy="15" r="1.15" fill="#9195e1"/>
+   <circle cx="1274" cy="85" r="0.7" fill="#6f79cd"/>
+   <circle cx="1199" cy="118" r="1.55" fill="#d8f6ff"/>
+   <circle cx="593" cy="60" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1279" cy="82" r="1.55" fill="#d8f6ff"/>
+   <circle cx="496" cy="17" r="0.7" fill="#6f79cd"/>
+   <circle cx="653" cy="32" r="0.7" fill="#6f79cd"/>
+   <circle cx="1174" cy="27" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1127" cy="119" r="1.55" fill="#d8f6ff"/>
+   <circle cx="514" cy="153" r="1.15" fill="#9195e1"/>
+   <circle cx="1150" cy="115" r="0.7" fill="#6f79cd"/>
+   <circle cx="341" cy="84" r="1.15" fill="#9195e1"/>
+   <circle cx="663" cy="101" r="1.55" fill="#d8f6ff"/>
+   <circle cx="287" cy="149" r="1.55" fill="#d8f6ff"/>
+   <circle cx="89" cy="51" r="1.15" fill="#9195e1"/>
+   <circle cx="768" cy="119" r="0.7" fill="#6f79cd"/>
+   <circle cx="511" cy="165" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1111" cy="70" r="0.7" fill="#6f79cd"/>
+   <circle cx="882" cy="109" r="0.7" fill="#6f79cd"/>
+   <circle cx="355" cy="139" r="0.7" fill="#6f79cd"/>
+   <circle cx="1237" cy="32" r="0.7" fill="#6f79cd"/>
+   <circle cx="933" cy="97" r="0.7" fill="#6f79cd"/>
+   <circle cx="953" cy="128" r="1.55" fill="#d8f6ff"/>
+   <circle cx="583" cy="17" r="0.7" fill="#6f79cd"/>
+   <circle cx="964" cy="10" r="0.7" fill="#6f79cd"/>
+   <circle cx="32" cy="83" r="0.7" fill="#6f79cd"/>
+   <circle cx="228" cy="41" r="0.7" fill="#6f79cd"/>
+   <circle cx="1269" cy="100" r="1.55" fill="#d8f6ff"/>
+   <circle cx="1327" cy="162" r="1.15" fill="#9195e1"/>
+   <circle cx="1023" cy="46" r="1.15" fill="#9195e1"/>
+   <circle cx="341" cy="101" r="1.15" fill="#9195e1"/>
+   <circle cx="415" cy="122" r="0.7" fill="#6f79cd"/>
+   <circle cx="505" cy="44" r="1.15" fill="#9195e1"/>
+   <circle cx="1503" cy="30" r="1.15" fill="#9195e1"/>
+   <circle cx="1510" cy="1" r="0.7" fill="#6f79cd"/>
+  </g>
+  <g fill="#9dd8ff">
+   <use xlink:href="#star" x="143" y="46"/>
+   <use xlink:href="#star" transform="translate(397 98) scale(.59)"/>
+   <use xlink:href="#star" transform="translate(789 113) scale(.73)"/>
+   <use xlink:href="#star" transform="translate(1357 66) scale(.96)"/>
+  </g>
+  <path d="M976 39A45 45 0 1 1 949 119A43 43 0 0 0 976 39" fill="#fff2c9"/>
+  <path d="M932 97 965 93 1005 95 1065 91 1110 94 1092 98 1057 97 1030 101ZM30 128 155 122 210 125 162 131ZM1064 120 1187 114 1304 121 1199 119 1170 124Z" fill="#8266cd" opacity=".37"/>
+ </g>
+ <g id="hills">
+  <path d="M-20 177 88 164 129 174 199 164 245 177 303 155 351 160 427 140 490 157 572 175 701 156 744 163 816 151 869 160 979 148 1058 154 1192 127 1269 161 1326 151 1369 167 1417 155 1460 159 1587 137V355H-20Z" fill="#44328d"/>
+  <path d="M-30 151 55 171 130 160 256 193 320 178 395 190 459 179 555 200 636 190 742 168 798 174 885 145 963 181 1009 176 1146 205 1253 171 1292 178 1448 136 1486 142 1545 134 1654 174V358H-30Z" fill="url(#range)"/>
+  <path d="m709 180 65-10 26 1 85-26-26 13-65 19-17-2Zm539-7 42 3 154-40-57 21-69 11-27 14Zm-1300-17 84 14 95-9-66 16Z" fill="#655ac5" opacity=".6"/>
+  <path d="M-30 214Q132 146 356 222L506 191 577 185 718 218 779 206Q946 158 1138 228L1228 214 1262 212 1444 175 1614 190V357H-30Z" fill="#202164"/>
+  <path d="M-40 174 40 177 196 175 141 180ZM743 200 850 191 967 192 891 197ZM1131 166 1227 159 1437 166 1307 165 1186 170Z" fill="#945fd8" opacity=".46"/>
+ </g>
+ <path id="silhouette" d="M-15 0-8-10-12-9-5-21-9-19-3-31-5-29 0-45 5-29 3-31 9-18 6-20 13-9 9-11 16 0Z"/>
+<g id="woodland">
+  <g fill="#131451">
+    <polygon points="-50,361 -40,223 -17,228 4,233 21,237 43,241 64,245 80,248 99,251 110,252 123,253 135,254 153,255 171,255 185,255 206,254 228,252 248,250 259,249 281,246 292,244 303,243 319,241 333,239 353,236 371,234 393,232 411,231 425,230 434,230 446,230 465,230 474,230 494,230 511,231 522,232 538,232 561,234 581,235 597,235 607,235 622,236 634,236 655,235 669,235 685,234 705,232 722,231 741,228 757,226 770,224 781,223 790,222 803,220 820,217 841,214 852,213 873,210 882,210 899,209 915,208 935,208 948,208 963,209 976,210 999,212 1019,215 1042,220 1058,223 1075,226 1094,231 1106,233 1129,238 1146,242 1161,245 1170,246 1193,250 1204,251 1219,252 1230,253 1239,254 1262,254 1278,254 1293,254 1310,253 1328,251 1341,250 1360,248 1370,246 1384,245 1395,243 1409,241 1431,239 1452,236 1473,234 1483,233 1492,233 1514,232 1533,231 1544,231 1567,231 1588,232 1601,232 1615,233 1624,234 1644,235 1663,236 1690,361"/>
+    <use xlink:href="#silhouette" transform="translate(-40 225) scale(0.32)"/>
+    <use xlink:href="#silhouette" transform="translate(-17 230) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(4 235) scale(0.74)"/>
+    <use xlink:href="#silhouette" transform="translate(21 239) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(43 243) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(64 247) scale(0.52)"/>
+    <use xlink:href="#silhouette" transform="translate(80 250) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(99 253) scale(0.75)"/>
+    <use xlink:href="#silhouette" transform="translate(110 254) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(123 255) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(135 256) scale(1.05)"/>
+    <use xlink:href="#silhouette" transform="translate(153 257) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(171 257) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(185 257) scale(1.02)"/>
+    <use xlink:href="#silhouette" transform="translate(206 256) scale(0.58)"/>
+    <use xlink:href="#silhouette" transform="translate(228 254) scale(0.57)"/>
+    <use xlink:href="#silhouette" transform="translate(248 252) scale(0.88)"/>
+    <use xlink:href="#silhouette" transform="translate(259 251) scale(0.70)"/>
+    <use xlink:href="#silhouette" transform="translate(281 248) scale(0.36)"/>
+    <use xlink:href="#silhouette" transform="translate(292 246) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(303 245) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(319 243) scale(0.99)"/>
+    <use xlink:href="#silhouette" transform="translate(333 241) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(353 238) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(371 236) scale(1.08)"/>
+    <use xlink:href="#silhouette" transform="translate(393 234) scale(1.13)"/>
+    <use xlink:href="#silhouette" transform="translate(411 233) scale(0.39)"/>
+    <use xlink:href="#silhouette" transform="translate(425 232) scale(1.03)"/>
+    <use xlink:href="#silhouette" transform="translate(434 232) scale(0.99)"/>
+    <use xlink:href="#silhouette" transform="translate(446 232) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(465 232) scale(0.62)"/>
+    <use xlink:href="#silhouette" transform="translate(474 232) scale(1.18)"/>
+    <use xlink:href="#silhouette" transform="translate(494 232) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(511 233) scale(0.85)"/>
+    <use xlink:href="#silhouette" transform="translate(522 234) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(538 234) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(561 236) scale(0.50)"/>
+    <use xlink:href="#silhouette" transform="translate(581 237) scale(1.13)"/>
+    <use xlink:href="#silhouette" transform="translate(597 237) scale(0.95)"/>
+    <use xlink:href="#silhouette" transform="translate(607 237) scale(0.92)"/>
+    <use xlink:href="#silhouette" transform="translate(622 238) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(634 238) scale(0.40)"/>
+    <use xlink:href="#silhouette" transform="translate(655 237) scale(0.64)"/>
+    <use xlink:href="#silhouette" transform="translate(669 237) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(685 236) scale(0.89)"/>
+    <use xlink:href="#silhouette" transform="translate(705 234) scale(0.83)"/>
+    <use xlink:href="#silhouette" transform="translate(722 233) scale(0.85)"/>
+    <use xlink:href="#silhouette" transform="translate(741 230) scale(0.70)"/>
+    <use xlink:href="#silhouette" transform="translate(757 228) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(770 226) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(781 225) scale(0.38)"/>
+    <use xlink:href="#silhouette" transform="translate(790 224) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(803 222) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(820 219) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(841 216) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(852 215) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(873 212) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(882 212) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(899 211) scale(1.16)"/>
+    <use xlink:href="#silhouette" transform="translate(915 210) scale(0.58)"/>
+    <use xlink:href="#silhouette" transform="translate(935 210) scale(0.63)"/>
+    <use xlink:href="#silhouette" transform="translate(948 210) scale(0.55)"/>
+    <use xlink:href="#silhouette" transform="translate(963 211) scale(0.74)"/>
+    <use xlink:href="#silhouette" transform="translate(976 212) scale(0.69)"/>
+    <use xlink:href="#silhouette" transform="translate(999 214) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1019 217) scale(0.90)"/>
+    <use xlink:href="#silhouette" transform="translate(1042 222) scale(1.15)"/>
+    <use xlink:href="#silhouette" transform="translate(1058 225) scale(0.51)"/>
+    <use xlink:href="#silhouette" transform="translate(1075 228) scale(0.94)"/>
+    <use xlink:href="#silhouette" transform="translate(1094 233) scale(0.32)"/>
+    <use xlink:href="#silhouette" transform="translate(1106 235) scale(0.84)"/>
+    <use xlink:href="#silhouette" transform="translate(1129 240) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(1146 244) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(1161 247) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(1170 248) scale(0.71)"/>
+    <use xlink:href="#silhouette" transform="translate(1193 252) scale(0.92)"/>
+    <use xlink:href="#silhouette" transform="translate(1204 253) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(1219 254) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(1230 255) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(1239 256) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(1262 256) scale(0.66)"/>
+    <use xlink:href="#silhouette" transform="translate(1278 256) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(1293 256) scale(0.66)"/>
+    <use xlink:href="#silhouette" transform="translate(1310 255) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1328 253) scale(0.49)"/>
+    <use xlink:href="#silhouette" transform="translate(1341 252) scale(0.97)"/>
+    <use xlink:href="#silhouette" transform="translate(1360 250) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1370 248) scale(0.47)"/>
+    <use xlink:href="#silhouette" transform="translate(1384 247) scale(0.41)"/>
+    <use xlink:href="#silhouette" transform="translate(1395 245) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(1409 243) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(1431 241) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(1452 238) scale(0.87)"/>
+    <use xlink:href="#silhouette" transform="translate(1473 236) scale(0.80)"/>
+    <use xlink:href="#silhouette" transform="translate(1483 235) scale(0.68)"/>
+    <use xlink:href="#silhouette" transform="translate(1492 235) scale(0.89)"/>
+    <use xlink:href="#silhouette" transform="translate(1514 234) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(1533 233) scale(0.67)"/>
+    <use xlink:href="#silhouette" transform="translate(1544 233) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1567 233) scale(0.61)"/>
+    <use xlink:href="#silhouette" transform="translate(1588 234) scale(0.84)"/>
+    <use xlink:href="#silhouette" transform="translate(1601 234) scale(0.41)"/>
+    <use xlink:href="#silhouette" transform="translate(1615 235) scale(1.05)"/>
+    <use xlink:href="#silhouette" transform="translate(1624 236) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(1644 237) scale(0.48)"/>
+    <use xlink:href="#silhouette" transform="translate(1663 238) scale(1.06)"/>
+  </g>
+  <g fill="#070c2b">
+    <polygon points="-50,361 -40,261 -23,264 -6,268 9,271 27,274 39,276 55,279 66,280 78,281 88,282 104,283 116,284 130,284 145,284 165,283 180,282 193,281 205,280 224,278 233,277 250,275 270,272 287,270 309,268 320,267 333,266 345,265 366,264 388,264 404,264 419,264 437,264 450,265 465,266 479,267 492,267 507,268 530,269 552,270 562,270 580,271 596,270 614,270 629,269 652,267 663,266 677,264 695,262 715,259 725,257 742,254 755,252 764,250 775,249 797,245 816,242 829,241 846,239 866,238 878,237 888,237 900,237 920,238 940,239 951,240 966,242 985,245 998,248 1007,249 1018,252 1036,255 1058,260 1079,265 1090,267 1102,269 1114,272 1124,273 1141,276 1163,279 1179,281 1198,282 1210,282 1230,283 1242,282 1257,282 1270,281 1285,280 1308,278 1321,277 1331,276 1353,273 1374,271 1386,270 1397,269 1415,267 1431,266 1442,266 1457,265 1467,265 1486,265 1498,265 1512,265 1522,265 1536,266 1555,267 1577,268 1589,269 1601,270 1614,270 1624,271 1638,271 1650,272 1668,272 1690,361"/>
+    <use xlink:href="#silhouette" transform="translate(-40 263) scale(0.57)"/>
+    <use xlink:href="#silhouette" transform="translate(-23 266) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(-6 270) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(9 273) scale(0.86)"/>
+    <use xlink:href="#silhouette" transform="translate(27 276) scale(0.94)"/>
+    <use xlink:href="#silhouette" transform="translate(39 278) scale(0.95)"/>
+    <use xlink:href="#silhouette" transform="translate(55 281) scale(0.71)"/>
+    <use xlink:href="#silhouette" transform="translate(66 282) scale(0.75)"/>
+    <use xlink:href="#silhouette" transform="translate(78 283) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(88 284) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(104 285) scale(0.59)"/>
+    <use xlink:href="#silhouette" transform="translate(116 286) scale(1.32)"/>
+    <use xlink:href="#silhouette" transform="translate(130 286) scale(1.22)"/>
+    <use xlink:href="#silhouette" transform="translate(145 286) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(165 285) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(180 284) scale(0.67)"/>
+    <use xlink:href="#silhouette" transform="translate(193 283) scale(0.90)"/>
+    <use xlink:href="#silhouette" transform="translate(205 282) scale(0.90)"/>
+    <use xlink:href="#silhouette" transform="translate(224 280) scale(1.23)"/>
+    <use xlink:href="#silhouette" transform="translate(233 279) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(250 277) scale(1.09)"/>
+    <use xlink:href="#silhouette" transform="translate(270 274) scale(0.58)"/>
+    <use xlink:href="#silhouette" transform="translate(287 272) scale(0.76)"/>
+    <use xlink:href="#silhouette" transform="translate(309 270) scale(0.71)"/>
+    <use xlink:href="#silhouette" transform="translate(320 269) scale(0.93)"/>
+    <use xlink:href="#silhouette" transform="translate(333 268) scale(0.86)"/>
+    <use xlink:href="#silhouette" transform="translate(345 267) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(366 266) scale(1.09)"/>
+    <use xlink:href="#silhouette" transform="translate(388 266) scale(0.91)"/>
+    <use xlink:href="#silhouette" transform="translate(404 266) scale(0.93)"/>
+    <use xlink:href="#silhouette" transform="translate(419 266) scale(0.52)"/>
+    <use xlink:href="#silhouette" transform="translate(437 266) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(450 267) scale(1.04)"/>
+    <use xlink:href="#silhouette" transform="translate(465 268) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(479 269) scale(0.54)"/>
+    <use xlink:href="#silhouette" transform="translate(492 269) scale(1.22)"/>
+    <use xlink:href="#silhouette" transform="translate(507 270) scale(0.95)"/>
+    <use xlink:href="#silhouette" transform="translate(530 271) scale(0.83)"/>
+    <use xlink:href="#silhouette" transform="translate(552 272) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(562 272) scale(0.70)"/>
+    <use xlink:href="#silhouette" transform="translate(580 273) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(596 272) scale(1.29)"/>
+    <use xlink:href="#silhouette" transform="translate(614 272) scale(1.22)"/>
+    <use xlink:href="#silhouette" transform="translate(629 271) scale(1.18)"/>
+    <use xlink:href="#silhouette" transform="translate(652 269) scale(1.26)"/>
+    <use xlink:href="#silhouette" transform="translate(663 268) scale(1.18)"/>
+    <use xlink:href="#silhouette" transform="translate(677 266) scale(1.40)"/>
+    <use xlink:href="#silhouette" transform="translate(695 264) scale(0.65)"/>
+    <use xlink:href="#silhouette" transform="translate(715 261) scale(0.56)"/>
+    <use xlink:href="#silhouette" transform="translate(725 259) scale(1.20)"/>
+    <use xlink:href="#silhouette" transform="translate(742 256) scale(0.93)"/>
+    <use xlink:href="#silhouette" transform="translate(755 254) scale(1.01)"/>
+    <use xlink:href="#silhouette" transform="translate(764 252) scale(1.08)"/>
+    <use xlink:href="#silhouette" transform="translate(775 251) scale(0.95)"/>
+    <use xlink:href="#silhouette" transform="translate(797 247) scale(0.76)"/>
+    <use xlink:href="#silhouette" transform="translate(816 244) scale(0.54)"/>
+    <use xlink:href="#silhouette" transform="translate(829 243) scale(0.71)"/>
+    <use xlink:href="#silhouette" transform="translate(846 241) scale(1.20)"/>
+    <use xlink:href="#silhouette" transform="translate(866 240) scale(1.20)"/>
+    <use xlink:href="#silhouette" transform="translate(878 239) scale(1.29)"/>
+    <use xlink:href="#silhouette" transform="translate(888 239) scale(1.08)"/>
+    <use xlink:href="#silhouette" transform="translate(900 239) scale(1.25)"/>
+    <use xlink:href="#silhouette" transform="translate(920 240) scale(0.67)"/>
+    <use xlink:href="#silhouette" transform="translate(940 241) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(951 242) scale(0.54)"/>
+    <use xlink:href="#silhouette" transform="translate(966 244) scale(0.78)"/>
+    <use xlink:href="#silhouette" transform="translate(985 247) scale(0.54)"/>
+    <use xlink:href="#silhouette" transform="translate(998 250) scale(0.92)"/>
+    <use xlink:href="#silhouette" transform="translate(1007 251) scale(0.93)"/>
+    <use xlink:href="#silhouette" transform="translate(1018 254) scale(0.53)"/>
+    <use xlink:href="#silhouette" transform="translate(1036 257) scale(1.03)"/>
+    <use xlink:href="#silhouette" transform="translate(1058 262) scale(1.07)"/>
+    <use xlink:href="#silhouette" transform="translate(1079 267) scale(1.15)"/>
+    <use xlink:href="#silhouette" transform="translate(1090 269) scale(1.40)"/>
+    <use xlink:href="#silhouette" transform="translate(1102 271) scale(1.12)"/>
+    <use xlink:href="#silhouette" transform="translate(1114 274) scale(1.05)"/>
+    <use xlink:href="#silhouette" transform="translate(1124 275) scale(1.36)"/>
+    <use xlink:href="#silhouette" transform="translate(1141 278) scale(0.60)"/>
+    <use xlink:href="#silhouette" transform="translate(1163 281) scale(0.67)"/>
+    <use xlink:href="#silhouette" transform="translate(1179 283) scale(1.00)"/>
+    <use xlink:href="#silhouette" transform="translate(1198 284) scale(1.10)"/>
+    <use xlink:href="#silhouette" transform="translate(1210 284) scale(1.14)"/>
+    <use xlink:href="#silhouette" transform="translate(1230 285) scale(0.98)"/>
+    <use xlink:href="#silhouette" transform="translate(1242 284) scale(0.82)"/>
+    <use xlink:href="#silhouette" transform="translate(1257 284) scale(1.20)"/>
+    <use xlink:href="#silhouette" transform="translate(1270 283) scale(1.17)"/>
+    <use xlink:href="#silhouette" transform="translate(1285 282) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(1308 280) scale(0.79)"/>
+    <use xlink:href="#silhouette" transform="translate(1321 279) scale(0.75)"/>
+    <use xlink:href="#silhouette" transform="translate(1331 278) scale(0.81)"/>
+    <use xlink:href="#silhouette" transform="translate(1353 275) scale(1.28)"/>
+    <use xlink:href="#silhouette" transform="translate(1374 273) scale(0.94)"/>
+    <use xlink:href="#silhouette" transform="translate(1386 272) scale(1.25)"/>
+    <use xlink:href="#silhouette" transform="translate(1397 271) scale(1.32)"/>
+    <use xlink:href="#silhouette" transform="translate(1415 269) scale(0.66)"/>
+    <use xlink:href="#silhouette" transform="translate(1431 268) scale(1.24)"/>
+    <use xlink:href="#silhouette" transform="translate(1442 268) scale(1.06)"/>
+    <use xlink:href="#silhouette" transform="translate(1457 267) scale(0.73)"/>
+    <use xlink:href="#silhouette" transform="translate(1467 267) scale(0.96)"/>
+    <use xlink:href="#silhouette" transform="translate(1486 267) scale(1.04)"/>
+    <use xlink:href="#silhouette" transform="translate(1498 267) scale(0.75)"/>
+    <use xlink:href="#silhouette" transform="translate(1512 267) scale(1.11)"/>
+    <use xlink:href="#silhouette" transform="translate(1522 267) scale(0.96)"/>
+    <use xlink:href="#silhouette" transform="translate(1536 268) scale(1.12)"/>
+    <use xlink:href="#silhouette" transform="translate(1555 269) scale(1.33)"/>
+    <use xlink:href="#silhouette" transform="translate(1577 270) scale(1.25)"/>
+    <use xlink:href="#silhouette" transform="translate(1589 271) scale(1.38)"/>
+    <use xlink:href="#silhouette" transform="translate(1601 272) scale(1.32)"/>
+    <use xlink:href="#silhouette" transform="translate(1614 272) scale(0.85)"/>
+    <use xlink:href="#silhouette" transform="translate(1624 273) scale(0.99)"/>
+    <use xlink:href="#silhouette" transform="translate(1638 273) scale(1.10)"/>
+    <use xlink:href="#silhouette" transform="translate(1650 274) scale(1.32)"/>
+    <use xlink:href="#silhouette" transform="translate(1668 274) scale(1.16)"/>
+  </g>
+</g>
+</defs>
+<defs>
+ <radialGradient id="warmHalo">
+  <stop stop-color="#ffac29" stop-opacity=".64"/><stop offset=".34" stop-color="#fe5a25" stop-opacity=".32"/><stop offset="1" stop-color="#e21a45" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="flame" x2="0" y2="1">
+  <stop stop-color="#ff602a"/><stop offset=".57" stop-color="#ff9a14"/><stop offset="1" stop-color="#ffda38"/>
+ </linearGradient>
+ <linearGradient id="steelBowl" x2="0" y2="1">
+  <stop stop-color="#ffd066"/><stop offset=".24" stop-color="#fa7024"/><stop offset="1" stop-color="#551737"/>
+ </linearGradient>
+ <linearGradient id="treetop" x1="0" y1="0" x2="1" y2=".75">
+  <stop stop-color="#2454ad"/><stop offset=".44" stop-color="#102656"/><stop offset="1" stop-color="#07142d"/>
+ </linearGradient>
+ <linearGradient id="turf" x2="0" y2="1">
+  <stop stop-color="#25488d"/><stop offset=".17" stop-color="#112653"/><stop offset="1" stop-color="#080c21"/>
+ </linearGradient>
+ <linearGradient id="rimLight"><stop stop-color="#ff812a" stop-opacity="0"/><stop offset=".5" stop-color="#ff7622"/><stop offset="1" stop-color="#ff812a" stop-opacity="0"/></linearGradient>
+ <g id="hazard">
+  <ellipse cx="0" cy="232" rx="82" ry="100" fill="url(#warmHalo)"/>
+  <path d="M-11 300V286L-37 279-40 275-29 269-12 260H7L32 270 40 275 35 281 29 299Z" fill="#341430" stroke="#1b1330" stroke-width="2"/>
+  <path d="M-36 275-19 268-7 260H8L35 275ZM-24 280H30L26 294 11 293 8 287Z" fill="url(#steelBowl)"/>
+  <path d="M-37 276H38" stroke="#ffed96" stroke-width="4"/>
+  <path d="m-26 280 10 5 10 1 4 11h20L9 288Z" fill="#6a2035"/>
+  <!-- The fire is on its way up. The lit part measures 17 C64 rows. -->
+  <path fill="url(#flame)" d="M0 260C-7 256-11 236-8 225Q-16 216-14 205L-7 212Q-3 207-4 194C-4 186 1 184 3 175Q3 193 10 205C10 213 6 216 6 221L14 211C16 228 10 234 9 241Q7 254 0 260Z"/>
+  <path fill="#ffe12c" d="M1 260Q-4 257-7 234L-6 226-11 214-4 220Q3 209 0 192Q6 204 4 216L2 230 10 222Q10 240 1 260Z"/>
+  <path fill="#fffae0" d="M1 259Q-5 247-4 237L-1 240Q0 234 3 224L4 239 7 237Q5 250 1 259Z"/>
+  <path fill="#fff1a5" d="M-1 191Q1 183 3 180L2 189Z"/>
+  <path d="M-63 302H65" stroke="url(#rimLight)" stroke-width="5"/>
+ </g>
+ <g id="conifer">
+   <path fill="#060e27" stroke="#334889" stroke-linejoin="round" stroke-width="3" d="M0 0-19 27-9 24-29 55-21 51-38 82-25 80-37 103-29 101-39 124-31 125-38 150-10 144-8 160 10 160 12 145 33 151 29 142 38 143 27 121 35 124 25 104 37 108 26 82 36 83 21 56 26 56 12 29 18 29Z"/>
+   <path fill="#154378" d="M-1 4-15 26-9 23-25 48-15 45-23 64-31 77-15 70-30 98-16 93-31 119-19 114-33 144-17 139-9 127-5 138-3 122 10 131 15 124-7 105 3 106-11 86 8 93-7 64 5 71-7 43 2 50-6 29 6 33Z"/>
+   <path fill="#459ce9" d="m-1 2-17 25 10-5Zm-8 24-17 25 12-6-3 2 8-4 5-11-11 8Zm-11 27-15 26 12-5-4-1 14-13-7 1Zm0 31-14 18 10-3 4-8 6 1 3-10-10 8Zm-4 24-12 14 8-1 5-6 5-2 3-6-9 7Zm-4 23-8 15 8-4 9-12-8 5Z"/>
+   <path fill="#273c78" d="M9 29 24 52 15 48ZM9 49 34 79 21 74ZM19 81 33 103 20 99ZM9 103 24 113 31 122 20 117ZM14 128 30 134 34 140 21 139Z"/>
+ </g>
+ <g id="oak">
+  <path d="M-15 300-9 285-9 237-12 210-37 181-28 181-5 196 8 178 14 183 8 202 32 191 13 213 6 234 9 290 19 300Z" fill="#0c1232" stroke="#3857a0" stroke-width="3"/>
+  <path d="M-10 231-6 215-16 192-4 204 -3 241-6 285-9 292Z" fill="#6581dc"/>
+  <path d="M3 100 24 105 42 116 49 132 46 138 60 146 64 164 59 173 63 187 49 201 43 202 31 217 14 219-8 224-17 218-29 220-43 209-45 202-57 197-63 184-58 175-65 165-62 149-51 138-50 128-34 119-30 111-16 103Z" stroke="#3448a0" stroke-width="3" fill="url(#treetop)"/>
+  <path fill="#111736" d="m-57 172 20 6 4-13 13 15 4-9 14 15 3-24 19 13 14-20 2 8 20-7 4 17-11 12 7-1-8 12-19 3 5 7-26 7-4-5-18 7-21-9 2-8-16-2Z"/>
+  <path fill="#3869c2" d="m-58 151 12-14 10 4 19-17-16-2 15-12 27-7 16 6-24 2-15 10 12 2-11 9-4-3-7 14-17 6-9-3Zm13 21 16-15 20-4-16 10-8-1Zm-5 6-3 11 13 5-2-8 9-5-11 2Zm58-48 18-11 13 8 4 13-16-12Z"/>
+  <path fill="#91abfc" d="m-32 119 11-11 21-7 12 4-18 1-13 10-1-4Zm-26 28 8-14 14-2-11 5-3 8Zm-4 15 3-10 7-2Z"/>
+  <path fill="#955078" d="m35 120 11 10 4 9-9-6Zm19 24 7 11 3 10-7-6Zm2 34 4 10-16 12 9-10-6 2Z"/>
+ </g>
+ <pattern id="soil" x="0" y="300" width="93" height="40" patternUnits="userSpaceOnUse">
+  <path fill="#090d26" d="M0 0H93V40H0Z"/>
+  <path fill="#151d44" d="M0 5H93V14L70 20 49 35 59 20 32 26 14 36 26 18 0 23Z"/>
+  <path fill="#283871" d="M0 5H93V11L78 15 84 11 62 12 48 20 49 16 27 17 20 14 0 16Z"/>
+  <path fill="#4370c2" d="M0 0H93V7H78L62 11 65 7 40 10 33 6 19 10 11 7H0Z"/>
+  <path fill="#8bcfff" d="M0 0H93V3L60 5 32 3H0Z"/>
+ </pattern>
+ <g id="circuit">
+  <path fill="url(#soil)" d="M0 300H1960V340H0Z"/>
+  <use xlink:href="#conifer" transform="translate(5 140)"/>
+  <use xlink:href="#conifer" transform="translate(85 140)"/>
+  <use xlink:href="#oak" x="540"/>
+  <use xlink:href="#conifer" transform="translate(885 220) scale(1 .5)"/>
+  <use xlink:href="#conifer" transform="translate(965 220) scale(1 .5)"/>
+  <clipPath id="surface"><path d="M1205 300V295L1345 225H1365V220H1485V300ZM1565 220H1685V300H1565ZM1765 220H1952V300H1765Z"/></clipPath>
+  <g clip-path="url(#surface)">
+  <path fill="url(#turf)" d="M1205 300 1205 295 1345 225H1365V220H1485V300ZM1565 220H1685V300H1565ZM1765 220H1952V300H1765Z"/>
+  <path fill="#111633" d="m1232 298 55-26-18 22 75-40-26 35 80-39-29 43 63-24-9 24 62-44v51Zm349-8 64-43-13 25 47-24-22 44Zm210-7 81-39-39 30 79-32-53 53Z"/>
+  <path fill="#325695" d="m1246 285 112-57 41 2-47 10-17 16 2-10Zm143-38 54-18-20 17 3-9Zm224 9 30-22 16 2-22 7Zm185 4 45-26 17-2-41 22Z"/>
+  <path fill="none" stroke="#5680d8" stroke-width="9" d="M1205 299 1345 229H1365V224H1485M1565 224H1685M1765 224H1935"/>
+  <path fill="none" stroke="#99e0ff" stroke-width="3" d="M1205 296 1345 226H1365V221H1485M1565 221H1685M1765 221H1935"/>
+  </g>
+  <use xlink:href="#hazard" x="245"/>
+  <use xlink:href="#hazard" x="725"/>
+  <use xlink:href="#hazard" x="1525"/>
+  <use xlink:href="#hazard" x="1725"/>
+ </g>
+</defs>
+<defs>
+  <!-- Hand-drawn motocross bike, axle centres 80 units apart before the change of inclination. -->
+  <g id="tyre">
+    <circle r="19.6" stroke="#52b5ff" fill="none" stroke-width="3"/>
+    <circle r="19" fill="#101d30" stroke="#101d30" stroke-width="2.8" stroke-dasharray="3.1 2.3"/>
+    <circle r="15" fill="none" stroke="#3054a1" stroke-width="1.7"/>
+    <circle r="12.4" fill="#273771" stroke="#101d30" stroke-width="1.8"/>
+    <path d="M-12 0H12 M0-12V12 M-8.5-8.5 8.5 8.5 M-8.5 8.5 8.5-8.5 M-11-4 11 4 M-11 4 11-4 M-4-11 4 11 M4-11-4 11" fill="none" stroke="#8abeed" stroke-width="1.1"/>
+    <circle r="12.1" fill="none" stroke="#fff9db" stroke-width="1.4"/>
+    <circle r="5.8" fill="#254154" stroke="#8acaff" stroke-width="1.8"/>
+    <circle r="2" fill="#ffe59e"/>
+    <path d="M-15-6Q-10-17 1-16" stroke="#6b8491" stroke-width="1.3" fill="none"/>
+  </g>
+  <g id="frame" stroke="#161832" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#tyre" transform="scale(.966)"/>
+    <use xlink:href="#tyre" transform="translate(80 0) scale(.966)"/>
+    <!-- Swingarm, motor, chain and exhaust -->
+    <path d="M-1-2 34-15 44-10 34-5 0 2Z" fill="#91a5a2" stroke-width="2.3"/>
+    <path d="M0 5 38 1M-4-3 32-13" stroke-width="1.6"/>
+    <path d="M-12-26 5-28 32-18 37-6 55-5 63-17 59-33 10-34Z" fill="#152739" stroke-width="2.8"/>
+    <path d="m27-17 13 3 10-10 6 3-4 13-14 3-8-4Z" fill="#93bcb4" stroke-width="1.7"/>
+    <path d="M45-22 52-20M44-19 51-17M43-16 50-14" stroke-width="1.5"/>
+    <path d="M57-21Q68-7 52-4L37-3" stroke="#0d1b2c" fill="none" stroke-width="5.6"/>
+    <path d="M57-21Q68-7 52-4L37-3" stroke="#fab945" fill="none" stroke-width="2.6"/>
+    <path d="M0 0 33-10M14-22 4-2" stroke="#152336" stroke-width="5"/>
+    <path d="M0 0 32-10" stroke="#e9e9c5" stroke-width="2"/>
+    <circle cx="34" cy="-9" r="6" fill="#617580" stroke-width="2.3"/>
+    <path d="M59-38 66-13M62-27 79 0" fill="none" stroke-width="6.8"/>
+    <path d="M61-34 79 0" fill="none" stroke="#fff0b0" stroke-width="2.9"/>
+    <path d="M71-15 80 0" stroke="#ed9636" stroke-width="4.3"/>
+    <path d="M-16-29 -6-32 13-32 30-29 47-32 58-38 63-33 57-24 34-20 23-19 10-26Z" fill="currentColor" stroke-width="2.8"/>
+    <path d="M-12-28 9-27 19-23 13-20 0-23-12-24Z" fill="#637687" stroke-width="1.9"/>
+    <path d="M-10-30 6-30 18-27" fill="none" stroke="#ffe0a2" stroke-width="1.7"/>
+    <path d="m8-33 28 1 11-3-3 6-14 3-12-2Z" fill="#102138" stroke-width="1.3"/>
+    <path d="m15-27 20 1-5 7-7 1Z" fill="#fff5c9" stroke-width="1.6"/>
+    <path d="m43-26 14-7-6 6Z" fill="#fff5cf" stroke="none"/>
+    <path d="M59-42 68-43 73-32 66-29Z" fill="#fff1c8" stroke-width="2"/>
+    <path d="m66-24 13-4 15 3 6 4-19-2-11 3Z" fill="currentColor" stroke-width="2.3"/>
+    <path d="m75-25 7-1 8 2" stroke="#fff6c2" stroke-width="1.1" fill="none"/>
+    <path d="M62-33 57-47 62-49M59-47C71-50 73-46 72-40" fill="none" stroke-width="2.2"/>
+    <path d="M-19-28 -7-32 14-32 30-29 46-32 58-38 62-34M64-43 68-43 73-32M67-24 79-28 94-25" stroke="#ffbf5b" fill="none" stroke-width="1.8"/>
+    <path d="M-14-25 9-25 23-19 35-20 47-24M29-8l13 3 12-4" stroke="#6bafff" stroke-width="2.1" fill="none"/>
+  </g>
+  <!-- Both riders use the same pose. The origin is at the rear axle. -->
+  <g id="rider" stroke="#0a112c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10-61 24-59 30-45 38-41 37-36 24-35 16-46Z" fill="#6273a1"/>
+    <use xlink:href="#frame" transform="matrix(.875 -.4375 .4375 .875 0 0)"/>
+    <!-- Knee guard, boot and heel -->
+    <path d="M7-67 16-69 30-52 33-44 31-23 23-22 20-42 9-51 5-57Z" fill="#f3f5ff"/>
+    <path d="M6-62 13-65 19-53 28-46 24-43 21-45 8-53Z" fill="#7486c4" stroke="none"/>
+    <path d="m24-49 8 1 2 7-4 7-7-2 2-4-3-3Z" fill="currentColor" stroke-width="1.8"/>
+    <path d="M22-32 31-33 32-21 39-17 37-13 22-13 20-17Z" fill="#16224d"/>
+    <path d="m22-27 8-1m-8 5 7-1m-6 8 13-1" fill="none" stroke="#adccff" stroke-width="2"/>
+    <path d="m31-32 1 10 6 4" stroke="#fff4c9" stroke-width="1.6" fill="none"/>
+    <!-- Jersey, elbow and glove -->
+    <path d="M4-63 8-82Q11-91 20-92L27-86 23-79 18-68 19-61 12-58Z" fill="currentColor" stroke-width="2.6"/>
+    <path d="M7-68 11-81 17-85 14-77 21-79 15-71 15-62Z" fill="#0c1947" opacity=".42" stroke="none"/>
+    <path d="M6-72 19-69 18-65 5-68Z" fill="#fffeeb" stroke="none"/>
+    <path d="M13-83Q16-90 21-88L26-78 35-71 32-66 20-72 14-78" fill="currentColor"/>
+    <path d="m21-76 6-3 3 4-5 4-4-2Z" fill="#fffbe4" stroke="none"/>
+    <path d="M30-72 36-73 39-69 36-65 30-67Z" fill="#396292" stroke-width="1.8"/>
+    <path d="M8-81Q11-95 21-90M4-63 5-67" stroke="#a9d8ff" fill="none" stroke-width="1.7"/>
+    <path d="m28-74 5 4 4-1" fill="none" stroke="#fff4cd" stroke-width="1.7"/>
+    <!-- Visor above a gold lens -->
+    <path d="M14-92 17-101 23-100 23-92 20-87Z" fill="#d87944"/>
+    <path d="M13-94Q6-101 11-106Q15-111 24-108L32-102 28-97 29-91 22-90 19-93Z" fill="#fff8d8" stroke-width="2.5"/>
+    <path d="M11-102Q16-108 24-106L16-103 15-100Z" fill="currentColor" stroke="none"/>
+    <path d="M10-100 19-99 18-96 12-96Z" fill="currentColor" stroke="none"/>
+    <path d="m18-101 12 1-3 6-8-1Z" fill="#101e31" stroke-width="1.5"/>
+    <path d="m22-99 6 .2-3 2.4h-3Z" fill="#ffb534" stroke="none"/>
+    <path d="m15-103 16-1 4 4-9-2-9 1Z" fill="currentColor" stroke-width="1.4"/>
+    <path d="m13-106q6-5 13-1" fill="none" stroke="#d3ecff" stroke-width="1.7"/>
+  </g>
+</defs>
+<defs>
+  <path id="hud0" fill-rule="evenodd" d="M5 0H20V27L15 32H0V5ZM8 6L6 8V26H12L14 24V6Z"/>
+  <path id="hudOne" d="M0 5L8 0H15V26H20V32H0V26H8V8L0 12Z"/>
+  <path id="hudTwo" d="M0 5L5 0H20V14L15 19H8L6 21V26H20V32H0V18L5 13H12L14 11V6H8L6 8V10H0Z"/>
+  <path id="hudThree" d="M0 0H20V13L17 16L20 19V27L15 32H0V26H12L14 24V21L12 19H4V13H12L14 11V6H0Z"/>
+  <path id="hudEight" fill-rule="evenodd" d="M5 0H20V13L17 16L20 19V27L15 32H0V19L3 16L0 13V5ZM8 6L6 8V11L8 13H12L14 11V6ZM8 19L6 21V26H12L14 24V21L12 19Z"/>
+  <path id="hudColon" d="M0 8H6V14H0ZM0 19H6V25H0Z"/>
+  <g id="hudEmpty">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hud0" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hud0" x="58"/>
+    <use xlink:href="#hud0" x="82"/>
+  </g>
+  <g id="hudTime1">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTwo" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hudTwo" x="58"/>
+    <use xlink:href="#hudEight" x="82"/>
+  </g>
+  <g id="hudSum1">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTime1" x="24"/>
+  </g>
+  <g id="hudTime2">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTwo" x="24"/>
+    <use xlink:href="#hudColon" x="48"/>
+    <use xlink:href="#hudThree" x="58"/>
+    <use xlink:href="#hud0" x="82"/>
+  </g>
+  <g id="hudSum2">
+    <use xlink:href="#hud0"/>
+    <use xlink:href="#hudTime2" x="24"/>
+  </g>
+  <path id="hudT" d="M0 0H10V2.6H6.5V12H3.5V2.6H0Z"/>
+  <path id="hudI" d="M0 0H3V12H0Z"/>
+  <path id="hudM" d="M0 0H3L6 5L9 0H12V12H9.2V4.8L6 9.6L2.8 4.8V12H0Z"/>
+  <path id="hudE" d="M0 0H9V2.5H3V4.7H8.5V7.2H3V9.5H9V12H0Z"/>
+  <path id="hudO" fill-rule="evenodd" d="M2 0H10V10L8 12H0V2ZM3 2.5V9.5H7V2.5Z"/>
+  <path id="hudA" fill-rule="evenodd" d="M0 12L4 0H8L12 12H8.8L8.1 9.6H3.9L3.2 12ZM4.6 7.3H7.4L6 2.7Z"/>
+  <path id="hudL" d="M0 0H3V9.4H9V12H0Z"/>
+  <g id="hudTimeWord">
+    <use xlink:href="#hudT"/>
+    <use xlink:href="#hudI" x="13"/>
+    <use xlink:href="#hudM" x="19"/>
+    <use xlink:href="#hudE" x="34"/>
+  </g>
+  <g id="hudTotalWord">
+    <use xlink:href="#hudT"/>
+    <use xlink:href="#hudO" x="13"/>
+    <use xlink:href="#hudT" x="26"/>
+    <use xlink:href="#hudA" x="37"/>
+    <use xlink:href="#hudL" x="51"/>
+    <use xlink:href="#hudTimeWord" x="68"/>
+  </g>
+  <g id="hudDial">
+    <path d="M152.6 60.1Q155.4 52.3 160.4 46.2L184.7 52.9L179 62.9Z" fill="#48ead9"/>
+    <path d="M162.6 43.8Q169.2 36.7 177.5 32.1L196.9 42.7L186.2 51.2Z" fill="#4fdced"/>
+    <path d="M180.8 30.2Q190.4 25 201.3 21.6L214.1 35.2L199.3 41.3Z" fill="#58bff7"/>
+    <path d="M205.5 20.4Q217 17.1 229.7 15.9L234.5 31.1L217.1 34.3Z" fill="#719fff"/>
+    <path d="M234.3 15.5Q247 14.5 259.7 15.5L256.1 30.7H237.9Z" fill="#9288ff"/>
+    <path d="M264.3 15.9Q277 17.1 288.5 20.4L276.9 34.3L259.5 31.1Z" fill="#b38bfc"/>
+    <path d="M292.7 21.6Q303.6 25 313.2 30.2L294.7 41.3L279.9 35.2Z" fill="#d482ea"/>
+    <path d="M316.5 32.1Q324.8 36.7 331.4 43.8L307.8 51.2L297.1 42.7Z" fill="#fa80a7"/>
+    <path d="M333.6 46.2Q338.6 52.3 341.4 60.1L315 62.9L309.3 52.9Z" fill="#fa5035"/>
+    <path d="M188.6 59.1L195.9 60.5M197.3 49.3L203.5 51.9M210.9 41.5L215.4 45.1M228 36.5L230.4 40.7M247 34.8V39.2M266 36.5L263.6 40.7M283.1 41.5L278.6 45.1M296.7 49.3L290.5 51.9M305.4 59.1L298.1 60.5" fill="none" stroke="#8887bd" stroke-width="2.4"/>
+  </g>
+  <g id="hudNeedle1">
+    <path d="M230 65L246 58L326 38L249 68L232 71Z" fill="#edf4ff" stroke="#0a1028" stroke-width="1.8"/>
+    <use xlink:href="#hudPivot"/>
+  </g>
+  <g id="hudNeedle2">
+    <path d="M230 63L248 58L343 52L249 68L230 69Z" fill="#edf4ff" stroke="#0a1028" stroke-width="1.8"/>
+    <use xlink:href="#hudPivot"/>
+  </g>
+  <g id="hudPivot">
+    <circle cx="247" cy="63" r="9" fill="#edf4ff"/>
+    <circle cx="247" cy="63" r="4.3" fill="#0a1028"/>
+  </g>
+  <g id="hudBase">
+    <path fill="#0a1028" d="M0 0H1520V86H0Z"/>
+    <path d="M1029 11L1018 75M1237 11L1226 75" stroke="#494779" stroke-width="2.5" fill="none"/>
+    <path d="M508 26L502 60M634 26L628 60M760 26L754 60M886 26L880 60" fill="none" stroke="#333461" stroke-width="2"/>
+    <g transform="translate(392 27) skewX(-9)">
+      <path d="M-1 40H101L96 44H-1Z" fill="#55f6e8"/>
+      <g fill="#abaede">
+        <use xlink:href="#hudEmpty" x="126"/>
+        <use xlink:href="#hudEmpty" x="252"/>
+        <use xlink:href="#hudEmpty" x="378"/>
+        <use xlink:href="#hudEmpty" x="504"/>
+      </g>
+    </g>
+    <g fill="#a7a5ed">
+      <use xlink:href="#hudTimeWord" transform="translate(1107 9) skewX(-9)"/>
+      <use xlink:href="#hudTotalWord" transform="translate(1323 9) skewX(-9)"/>
+    </g>
+  </g>
+  <g id="hud1">
+    <use xlink:href="#hudBase"/>
+    <use xlink:href="#hudDial"/>
+    <use xlink:href="#hudNeedle1"/>
+    <path d="M375 11L364 75" stroke="#494779" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#hudTime1" fill="#55f6e8" transform="translate(392 27) skewX(-9)"/>
+    <g fill="#edf4ff">
+      <use xlink:href="#hudTime1" transform="translate(1059 29) skewX(-9) scale(1.42)"/>
+      <use xlink:href="#hudSum1" transform="translate(1291 29) skewX(-9) scale(1.42)"/>
+    </g>
+    <path d="M0 0H138L114 86H0Z" fill="#fa5035"/>
+    <g fill="#edf4ff" transform="translate(33 14) skewX(-15) scale(1.8)">
+      <use xlink:href="#hud0"/>
+      <use xlink:href="#hudOne" x="24"/>
+    </g>
+  </g>
+  <g id="hud2">
+    <use xlink:href="#hudBase"/>
+    <use xlink:href="#hudDial"/>
+    <use xlink:href="#hudNeedle2"/>
+    <path d="M375 11L364 75" stroke="#494779" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#hudTime1" fill="#55f6e8" transform="translate(392 27) skewX(-9)"/>
+    <g fill="#edf4ff">
+      <use xlink:href="#hudTime2" transform="translate(1059 29) skewX(-9) scale(1.42)"/>
+      <use xlink:href="#hudSum2" transform="translate(1291 29) skewX(-9) scale(1.42)"/>
+    </g>
+    <path d="M0 0H138L114 86H0Z" fill="#25cbdf"/>
+    <g fill="#0a1028" transform="translate(33 14) skewX(-15) scale(1.8)">
+      <use xlink:href="#hud0"/>
+      <use xlink:href="#hudTwo" x="24"/>
+    </g>
+  </g>
+</defs>
+<rect width="1520" height="855" fill="#040920"/>
+<use xlink:href="#hud1" y="0"/>
+<g transform="translate(0 87.5)" clip-path="url(#window)">
+ <use xlink:href="#nightSky"/>
+ <use xlink:href="#hills" x="0"/>
+ <use xlink:href="#woodland" x="0"/>
+ <use xlink:href="#circuit" x="-40"/>
+ <use xlink:href="#rider" color="#ff421c" transform="translate(280 165)"/>
+</g>
+<use xlink:href="#hud2" y="427.5"/>
+<g transform="translate(0 515)" clip-path="url(#window)">
+ <use xlink:href="#nightSky"/>
+ <use xlink:href="#hills" x="-18"/>
+ <use xlink:href="#woodland" x="-64"/>
+ <use xlink:href="#circuit" x="-345"/>
+ <use xlink:href="#rider" color="#1fe4ff" transform="translate(280 280)"/>
+</g>
+</svg>
